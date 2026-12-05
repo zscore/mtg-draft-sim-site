@@ -111,9 +111,8 @@ retrained per set by tools/export_deck_model.py and run in deck.js.
 
 x is the deck's card counts with basics, w card power, v rank-4 pair vectors between nonland cards
 (synergy), F the deck features (land count, curve, colours and splash, coloured-source shortfall) and
-aff the deck's mean pairwise affinity from the set's PickNet `pool` model (sets without one, HOB, MOM,
-TMT and WOE, go without). Reality Fracture (FRA) has no 17Lands game data yet, so no deck model: its
-pools get the PickNet build only. It is fit on 17Lands game results with play/draw, mulligans, ranks, skill and
+aff the deck's mean pairwise affinity from the set's PickNet `pool` model (sets without one, FRA, HOB, MOM,
+TMT and WOE, go without). It is fit on 17Lands game results with play/draw, mulligans, ranks, skill and
 record as covariates, so card values are skill-adjusted. Draft pools use a model fit on Premier Draft
 games, sealed pools one fit on Sealed games. Each picks its penalties on validation games (the first
 70% of events train, the next 15% validate).
