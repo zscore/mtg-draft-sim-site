@@ -158,7 +158,7 @@ News, ...) shows the printing its sheet's Scryfall query matched; main-set cards
 Rebuilding:
 
     python tools/export_model.py [checkpoint.pt]   # model/picknet.onnx, checked against PyTorch (needs torch, onnx, onnxscript, onnxruntime)
-                                                   # the site runs ../picknet's frahob_freeze.pt: all_d256_ep3 with FRA and HOB fitted in
+                                                   # the site runs ../picknet's trk_freeze.pt: frahob_freeze_full (all_d256_ep3 + FRA, HOB) with TRK fitted in
     python tools/build_data.py [SET ...]           # data/*.json (cards, Scryfall images, collation, context presets, mana facts)
     python tools/mana_facts.py [SET ...]           # just the mana facts in data/*.json, from ../mtg-data's Scryfall oracle dump
     ../mtg-deck-strength/.venv/bin/python tools/export_deck_model.py [SET ...]

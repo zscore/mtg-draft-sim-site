@@ -93,5 +93,10 @@
   "code": "HOB",
   "name": "The Hobbit",
   "n_picks": 14
+ },
+ {
+  "code": "TRK",
+  "name": "Star Trek",
+  "n_picks": 14
  }
 ]

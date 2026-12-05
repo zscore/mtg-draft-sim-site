@@ -13,11 +13,11 @@ from export_model import PICKNET, SHARDS, SITE, load
 NAMES = ("idx", "cnt", "pick", "oidx", "ocnt", "ctx", "sid")
 
 
-def main(path=str(PICKNET / "results/picknet_all/models/frahob_freeze.pt")):
+def main(path=str(PICKNET / "results/picknet_all/models/trk_freeze.pt")):
     m = load(path)
     pad = len(np.load(SHARDS / "cards.npz")["name_id"])  # the current card table's padding id
     out = []
-    for code in ("BLB", "LCI", "ECL", "FRA", "HOB"):
+    for code in ("BLB", "LCI", "ECL", "FRA", "HOB", "TRK"):
         d = SHARDS / f"{code}.PremierDraft"
         info = json.loads((d / "info.json").read_text())
         n = info["n_picks"]

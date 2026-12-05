@@ -608,3 +608,28 @@ SETS["FRA"] = dict(
     notes=["All slot rates are measured on Arena from 17Lands packs (the paper foil slot is a non-foil card of "
            "any rarity, a quarter of the time an echoed card)."],
 )
+
+SETS["TRK"] = play_booster(
+    "TRK", 306,
+    # "6-7 commons ... In 1 out of 25 Play Boosters, a Stardates card will replace a common" (30 SDS mythics;
+    # the Klingon frame common is the same card on Arena)
+    commons=[(6, {"C": 1}), (1, {"C": 24, "SDS": 1})],
+    # rare slot: main set rare 80.1%, mythic 12.4%, plus Klingon frame (<1%), scene 1%, LCARS frame 1.8%,
+    # classic Enterprise 1.5%, borderless land 1% and LCARS shock land 1.4% rares (the shocks are main-set rares)
+    rare={"R": 80.1 + 1 + 1.8 + 1.5 + 1 + 1.4, "M": 12.4},
+    # wildcard: common 20.8%, uncommon 54.1% (+ Klingon 1%, scene 1.5%, LCARS 1%), rare 16.7%, mythic 2.6%
+    wild={"C": 20.8, "U": 54.1 + 1 + 1.5 + 1, "R": 16.7, "M": 2.6},
+    # foil slot: common 51.2%, uncommon 34.7% (+ Klingon 1%, scene 1.6%, LCARS 1.1%), rare 6.3%, mythic 1%
+    foil={"C": 51.2, "U": 34.7 + 1 + 1.6 + 1.1, "R": 6.3, "M": 1},
+    # "common dual land" 40% + 10% foil; default, holodeck and away team basics the other half
+    land={"L": 50, "B": 50},
+    sheets={"C": q("e:trk r:c cn<=306 -t:basic", minus=["L"]),
+            # the ten common Planet duals
+            "L": q(cns("trk", [275, 277, 280, 281, 283, 288, 291, 293, 294, 305])), "B": basics("trk"),
+            "SDS": q("e:sds")},
+    unique=True,
+    balance={"cover": True, "cap": 2},
+    arena=dict(rare={"R": 86.9, "M": 13.1}, wild={"C": 21.6, "U": 58.6, "R": 17.0, "M": 2.8},
+               foil={"C": 51.1, "U": 39.1, "R": 8.4, "M": 1.4}),
+    sources=["star-trek"],
+)

@@ -47712,5 +47712,2827 @@
 "cmc": 0.0,
 "type": "Basic Land \u2014 Swamp"
 }
+],
+"e:trk r:c cn<=306 -t:basic": [
+{
+"name": "A Good Day to Die",
+"img": "https://cards.scryfall.io/normal/front/e/2/e2b350b2-0eda-4c2b-b9d6-b58ab4848545.jpg?1785981483",
+"rarity": "c",
+"colors": "B",
+"cmc": 1.0,
+"type": "Instant"
+},
+{
+"name": "Andoria",
+"img": "https://cards.scryfall.io/normal/front/0/e/0e9e72ef-3e34-4d19-aec0-b5e1ba84d244.jpg?1792632926",
+"rarity": "c",
+"colors": "",
+"cmc": 0.0,
+"type": "Land \u2014 Planet"
+},
+{
+"name": "Andromedan Automatons",
+"img": "https://cards.scryfall.io/normal/front/f/c/fc386662-0fe3-432f-85a8-9a06e1274245.jpg?1793361152",
+"rarity": "c",
+"colors": "W",
+"cmc": 3.0,
+"type": "Artifact Creature \u2014 Android"
+},
+{
+"name": "Assault Drone",
+"img": "https://cards.scryfall.io/normal/front/5/c/5ca2da7a-afbf-4b32-8ff6-ae899b9f70ad.jpg?1785981435",
+"rarity": "c",
+"colors": "B",
+"cmc": 4.0,
+"type": "Artifact Creature \u2014 Borg"
+},
+{
+"name": "Astute Terraformer",
+"img": "https://cards.scryfall.io/normal/front/2/e/2ef7c30c-3ee6-413d-bd24-476322f36cb8.jpg?1793361354",
+"rarity": "c",
+"colors": "G",
+"cmc": 2.0,
+"type": "Creature \u2014 Vulcan Scientist"
+},
+{
+"name": "Automated Warfare System",
+"img": "https://cards.scryfall.io/normal/front/3/d/3deae89b-b207-487b-9e82-1fa7fcd7854b.jpg?1785981442",
+"rarity": "c",
+"colors": "B",
+"cmc": 3.0,
+"type": "Artifact Creature \u2014 Construct"
+},
+{
+"name": "Bajor",
+"img": "https://cards.scryfall.io/normal/front/f/f/ff5254a6-4961-4604-b65b-2eb0ce9b1c82.jpg?1792632930",
+"rarity": "c",
+"colors": "",
+"cmc": 0.0,
+"type": "Land \u2014 Planet"
+},
+{
+"name": "Battle-Scarred Survivalist",
+"img": "https://cards.scryfall.io/normal/front/c/5/c567253e-a2ee-45de-b3c6-3aeafbf8237b.jpg?1785981454",
+"rarity": "c",
+"colors": "B",
+"cmc": 2.0,
+"type": "Creature \u2014 Klingon Scout"
+},
+{
+"name": "Boarding Action",
+"img": "https://cards.scryfall.io/normal/front/3/a/3a0d33cd-f81c-4950-81ed-9536061eca8a.jpg?1793361310",
+"rarity": "c",
+"colors": "R",
+"cmc": 2.0,
+"type": "Sorcery"
+},
+{
+"name": "Cantankerous Captain",
+"img": "https://cards.scryfall.io/normal/front/2/c/2c053ec5-d1ea-4526-8a0d-e4dfafb8ecdf.jpg?1786005671",
+"rarity": "c",
+"colors": "R",
+"cmc": 3.0,
+"type": "Creature \u2014 Tellarite Officer"
+},
+{
+"name": "Captain's Tutelage",
+"img": "https://cards.scryfall.io/normal/front/0/c/0c340eba-645d-416a-9ed4-f2303aa8c919.jpg?1785981528",
+"rarity": "c",
+"colors": "R",
+"cmc": 2.0,
+"type": "Enchantment \u2014 Aura"
+},
+{
+"name": "Cardassia Prime",
+"img": "https://cards.scryfall.io/normal/front/d/6/d634424f-9148-46a5-95e3-4965a9226bb4.jpg?1792632933",
+"rarity": "c",
+"colors": "",
+"cmc": 0.0,
+"type": "Land \u2014 Planet"
+},
+{
+"name": "Cetacean Ops",
+"img": "https://cards.scryfall.io/normal/front/a/8/a8dc7ecd-e6f0-4050-9d5b-8436f60a1395.jpg?1793361231",
+"rarity": "c",
+"colors": "U",
+"cmc": 4.0,
+"type": "Creature \u2014 Whale Officer"
+},
+{
+"name": "Cha'DIch Investigator",
+"img": "https://cards.scryfall.io/normal/front/1/6/16281200-4660-4871-afd2-d4720e6a3197.jpg?1785981461",
+"rarity": "c",
+"colors": "B",
+"cmc": 5.0,
+"type": "Creature \u2014 Klingon Warrior"
+},
+{
+"name": "Class-F Shuttlecraft",
+"img": "https://cards.scryfall.io/normal/front/5/5/55e0a183-4145-472f-8bed-a1f247febe06.jpg?1793361394",
+"rarity": "c",
+"colors": "",
+"cmc": 3.0,
+"type": "Artifact \u2014 Spacecraft"
+},
+{
+"name": "Cloistered Telepath",
+"img": "https://cards.scryfall.io/normal/front/9/5/959318c1-3f7e-4418-91ce-be529af27972.jpg?1785981391",
+"rarity": "c",
+"colors": "U",
+"cmc": 2.0,
+"type": "Creature \u2014 Talosian Advisor"
+},
+{
+"name": "Cold-Blooded Crew",
+"img": "https://cards.scryfall.io/normal/front/4/f/4f2d1830-baea-4735-b029-cb8c0b538d83.jpg?1785981563",
+"rarity": "c",
+"colors": "G",
+"cmc": 6.0,
+"type": "Creature \u2014 Gorn Warrior"
+},
+{
+"name": "Command Decision",
+"img": "https://cards.scryfall.io/normal/front/9/f/9f1f789b-5c08-4a4d-b3a3-4d51ad9f1a4d.jpg?1785981318",
+"rarity": "c",
+"colors": "W",
+"cmc": 2.0,
+"type": "Sorcery"
+},
+{
+"name": "Common Goal",
+"img": "https://cards.scryfall.io/normal/front/4/f/4fddc950-fbc5-4cf7-b694-dcd54ffccb31.jpg?1785981568",
+"rarity": "c",
+"colors": "G",
+"cmc": 2.0,
+"type": "Sorcery"
+},
+{
+"name": "Consider the Prime Directive",
+"img": "https://cards.scryfall.io/normal/front/4/e/4e8f75b8-cca7-4ed3-90db-bcac02e74611.jpg?1784036751",
+"rarity": "c",
+"colors": "U",
+"cmc": 3.0,
+"type": "Instant"
+},
+{
+"name": "Cybernetic Specialist",
+"img": "https://cards.scryfall.io/normal/front/b/1/b147f16e-a2d6-4d43-9213-9a2723b0d3ef.jpg?1786005495",
+"rarity": "c",
+"colors": "",
+"cmc": 2.0,
+"type": "Artifact Creature \u2014 Human Scientist"
+},
+{
+"name": "DOT-7 Repair Squad",
+"img": "https://cards.scryfall.io/normal/front/f/c/fca1528c-84cc-42d2-99ae-9f10f0e28743.jpg?1786005749",
+"rarity": "c",
+"colors": "W",
+"cmc": 4.0,
+"type": "Artifact Creature \u2014 Robot"
+},
+{
+"name": "Dahar Master",
+"img": "https://cards.scryfall.io/normal/front/1/1/1122fe1c-97f7-409d-ad37-0fed46f9f963.jpg?1793361323",
+"rarity": "c",
+"colors": "R",
+"cmc": 4.0,
+"type": "Creature \u2014 Klingon Warrior"
+},
+{
+"name": "Dathon and Picard at El-Adrel",
+"img": "https://cards.scryfall.io/normal/front/9/4/94e9d400-f2bb-46e7-8d41-6038ebdc6c8b.jpg?1785981571",
+"rarity": "c",
+"colors": "G",
+"cmc": 3.0,
+"type": "Instant"
+},
+{
+"name": "Dominion Assault Force",
+"img": "https://cards.scryfall.io/normal/front/2/8/28a55f63-1cbd-4362-a192-e42a06f44686.jpg?1793363014",
+"rarity": "c",
+"colors": "G",
+"cmc": 4.0,
+"type": "Creature \u2014 Jem'Hadar Warrior"
+},
+{
+"name": "Dominion Supervisor",
+"img": "https://cards.scryfall.io/normal/front/5/f/5fa76320-24c0-4294-8ae4-fb39e171fbe6.jpg?1785981577",
+"rarity": "c",
+"colors": "G",
+"cmc": 3.0,
+"type": "Creature \u2014 Vorta Doctor"
+},
+{
+"name": "Earth, Sector 001",
+"img": "https://cards.scryfall.io/normal/front/5/2/5278d354-97c4-4c21-a902-2f9252b151eb.jpg?1792632943",
+"rarity": "c",
+"colors": "",
+"cmc": 0.0,
+"type": "Land \u2014 Planet"
+},
+{
+"name": "Eject the Warp Core",
+"img": "https://cards.scryfall.io/normal/front/0/4/04a479be-8093-4775-a5d9-8b0e1683bf12.jpg?1785981475",
+"rarity": "c",
+"colors": "B",
+"cmc": 2.0,
+"type": "Instant"
+},
+{
+"name": "Emergency Holographic Crew",
+"img": "https://cards.scryfall.io/normal/front/5/3/53943948-8f24-495a-b6eb-e788fa169fcd.jpg?1793359393",
+"rarity": "c",
+"colors": "U",
+"cmc": 4.0,
+"type": "Artifact Creature \u2014 Illusion Officer"
+},
+{
+"name": "Emergency Medical Hologram",
+"img": "https://cards.scryfall.io/normal/front/d/d/dda6f965-cbdf-4dbc-b0b1-00c27e32f5f2.jpg?1786005719",
+"rarity": "c",
+"colors": "W",
+"cmc": 1.0,
+"type": "Artifact Creature \u2014 Illusion Doctor"
+},
+{
+"name": "Federation Field Medic",
+"img": "https://cards.scryfall.io/normal/front/b/3/b312dacd-b87f-44c1-a804-bee221e70f52.jpg?1785981333",
+"rarity": "c",
+"colors": "W",
+"cmc": 4.0,
+"type": "Creature \u2014 Human Doctor"
+},
+{
+"name": "Federation Probe",
+"img": "https://cards.scryfall.io/normal/front/f/9/f988ba84-fc78-41a2-b2f2-eebf78cee591.jpg?1785981405",
+"rarity": "c",
+"colors": "U",
+"cmc": 1.0,
+"type": "Artifact Creature \u2014 Construct"
+},
+{
+"name": "Ferenginar",
+"img": "https://cards.scryfall.io/normal/front/1/7/17fab75f-7ff9-4c50-a6f7-03a85cd275bf.jpg?1792632949",
+"rarity": "c",
+"colors": "",
+"cmc": 0.0,
+"type": "Land \u2014 Planet"
+},
+{
+"name": "Final Frontier",
+"img": "https://cards.scryfall.io/normal/front/3/4/34ea6df3-36e3-42c5-a4ed-a4cd18ec6dd0.jpg?1793013607",
+"rarity": "c",
+"colors": "G",
+"cmc": 3.0,
+"type": "Sorcery"
+},
+{
+"name": "First Contact",
+"img": "https://cards.scryfall.io/normal/front/5/4/5407e8f4-0c8e-4e66-9d2f-f22277aa38f4.jpg?1785981580",
+"rarity": "c",
+"colors": "G",
+"cmc": 2.0,
+"type": "Instant"
+},
+{
+"name": "Free Borg Revolutionaries",
+"img": "https://cards.scryfall.io/normal/front/6/7/6711e910-e5a8-4602-9559-de5374bffff2.jpg?1785981345",
+"rarity": "c",
+"colors": "W",
+"cmc": 5.0,
+"type": "Artifact Creature \u2014 Borg Rebel"
+},
+{
+"name": "Fugitive Listener",
+"img": "https://cards.scryfall.io/normal/front/b/d/bd04c738-b4e3-481e-9a68-d257524bf40e.jpg?1793361283",
+"rarity": "c",
+"colors": "B",
+"cmc": 3.0,
+"type": "Creature \u2014 El-Aurian Scout"
+},
+{
+"name": "Genesis Effect",
+"img": "https://cards.scryfall.io/normal/front/f/0/f0996bab-c2e4-4483-a76e-1355c81f1577.jpg?1793361330",
+"rarity": "c",
+"colors": "R",
+"cmc": 5.0,
+"type": "Instant"
+},
+{
+"name": "Guidance Failure",
+"img": "https://cards.scryfall.io/normal/front/8/6/86b790e6-3c99-4a95-8327-eb90ed9380f2.jpg?1785981409",
+"rarity": "c",
+"colors": "U",
+"cmc": 4.0,
+"type": "Instant"
+},
+{
+"name": "He's Dead, Jim",
+"img": "https://cards.scryfall.io/normal/front/2/c/2c309b0d-94b4-405e-be6c-18b407323e51.jpg?1785981492",
+"rarity": "c",
+"colors": "B",
+"cmc": 4.0,
+"type": "Instant"
+},
+{
+"name": "Horta",
+"img": "https://cards.scryfall.io/normal/front/a/b/abf44662-62ad-47fb-9cfe-6bed47133de5.jpg?1785981533",
+"rarity": "c",
+"colors": "R",
+"cmc": 6.0,
+"type": "Creature \u2014 Elemental"
+},
+{
+"name": "Humpback Whales",
+"img": "https://cards.scryfall.io/normal/front/6/0/605263f0-08b6-4cc7-aba7-eb49850f8832.jpg?1785981416",
+"rarity": "c",
+"colors": "U",
+"cmc": 6.0,
+"type": "Creature \u2014 Whale"
+},
+{
+"name": "I'm a Doctor, Not a . . .",
+"img": "https://cards.scryfall.io/normal/front/c/0/c07979d4-8a58-4cfb-bffa-74e8bd97c7ff.jpg?1785981585",
+"rarity": "c",
+"colors": "G",
+"cmc": 1.0,
+"type": "Instant"
+},
+{
+"name": "Interstellar Effigy",
+"img": "https://cards.scryfall.io/normal/front/4/b/4b7d505f-2a6b-4525-87c7-19e06d49c9df.jpg?1793361241",
+"rarity": "c",
+"colors": "U",
+"cmc": 5.0,
+"type": "Artifact Creature \u2014 Construct"
+},
+{
+"name": "Make It So",
+"img": "https://cards.scryfall.io/normal/front/7/1/7149df19-4833-47ca-8add-b897f55b930c.jpg?1793013541",
+"rarity": "c",
+"colors": "U",
+"cmc": 4.0,
+"type": "Sorcery"
+},
+{
+"name": "Malfunctioning Holodeck",
+"img": "https://cards.scryfall.io/normal/front/0/f/0faeffee-bb07-4b9d-8cdd-e9731bbd2396.jpg?1785981349",
+"rarity": "c",
+"colors": "W",
+"cmc": 3.0,
+"type": "Artifact"
+},
+{
+"name": "Marooned",
+"img": "https://cards.scryfall.io/normal/front/0/8/0820a78e-e392-423c-9d62-ddfda5cb3f03.jpg?1793716333",
+"rarity": "c",
+"colors": "U",
+"cmc": 1.0,
+"type": "Enchantment \u2014 Aura"
+},
+{
+"name": "Melkotian Adjudicator",
+"img": "https://cards.scryfall.io/normal/front/8/7/873c9933-7939-4376-873c-6a5b3bbc98d4.jpg?1793359395",
+"rarity": "c",
+"colors": "U",
+"cmc": 3.0,
+"type": "Creature \u2014 Melkotian Advisor"
+},
+{
+"name": "Moopsy",
+"img": "https://cards.scryfall.io/normal/front/d/f/dfbaf597-6be2-4aa0-88ae-cc4c94878add.jpg?1785981590",
+"rarity": "c",
+"colors": "G",
+"cmc": 1.0,
+"type": "Creature \u2014 Beast"
+},
+{
+"name": "Oberth-Class Starship",
+"img": "https://cards.scryfall.io/normal/front/7/e/7efe3788-ecf7-4b56-8970-bc324092941c.jpg?1793361187",
+"rarity": "c",
+"colors": "W",
+"cmc": 2.0,
+"type": "Artifact \u2014 Spacecraft"
+},
+{
+"name": "Obsidian Order Operative",
+"img": "https://cards.scryfall.io/normal/front/1/7/17a7b0a8-baaf-4e6a-8536-f511c796a713.jpg?1793361289",
+"rarity": "c",
+"colors": "B",
+"cmc": 4.0,
+"type": "Creature \u2014 Cardassian Officer Spy"
+},
+{
+"name": "Open Communications",
+"img": "https://cards.scryfall.io/normal/front/8/e/8eeec269-13f0-4923-9f13-e995acd73e00.jpg?1786396013",
+"rarity": "c",
+"colors": "U",
+"cmc": 1.0,
+"type": "Sorcery"
+},
+{
+"name": "Orion",
+"img": "https://cards.scryfall.io/normal/front/d/e/dec37ff4-d6e9-4b87-865b-125b17162465.jpg?1792632952",
+"rarity": "c",
+"colors": "",
+"cmc": 0.0,
+"type": "Land \u2014 Planet"
+},
+{
+"name": "Pattern Buffer Preservation",
+"img": "https://cards.scryfall.io/normal/front/2/3/23166580-9676-4025-916b-864568c2e59d.jpg?1793361304",
+"rarity": "c",
+"colors": "B",
+"cmc": 2.0,
+"type": "Sorcery"
+},
+{
+"name": "Perils of the Past",
+"img": "https://cards.scryfall.io/normal/front/3/d/3df10e9a-efb6-4945-9b1b-29200688702a.jpg?1785981548",
+"rarity": "c",
+"colors": "R",
+"cmc": 2.0,
+"type": "Instant"
+},
+{
+"name": "Pet Sehlat",
+"img": "https://cards.scryfall.io/normal/front/4/7/477a6a46-7fda-4666-87d9-a35c953dd94d.jpg?1793361200",
+"rarity": "c",
+"colors": "W",
+"cmc": 3.0,
+"type": "Creature \u2014 Bear"
+},
+{
+"name": "Photosynthetic Physician",
+"img": "https://cards.scryfall.io/normal/front/8/8/88b87ddb-fbf8-4e6e-9895-1b30ae5ad63a.jpg?1793361367",
+"rarity": "c",
+"colors": "G",
+"cmc": 5.0,
+"type": "Creature \u2014 Plant Doctor"
+},
+{
+"name": "Planetary Bombardment",
+"img": "https://cards.scryfall.io/normal/front/4/d/4d9c39ce-f598-48d1-afa0-22f9513f1483.jpg?1793013596",
+"rarity": "c",
+"colors": "R",
+"cmc": 1.0,
+"type": "Sorcery"
+},
+{
+"name": "Planetary Patrol",
+"img": "https://cards.scryfall.io/normal/front/1/6/163f5474-138d-4b47-a6f5-b1a0974e56a4.jpg?1785981552",
+"rarity": "c",
+"colors": "R",
+"cmc": 2.0,
+"type": "Creature \u2014 Scout"
+},
+{
+"name": "Plasma Cascade",
+"img": "https://cards.scryfall.io/normal/front/3/c/3c786a2f-3de4-4b24-a3a0-15b1f2a07324.jpg?1785981557",
+"rarity": "c",
+"colors": "R",
+"cmc": 3.0,
+"type": "Instant"
+},
+{
+"name": "Pure Energy",
+"img": "https://cards.scryfall.io/normal/front/2/1/215709a8-044f-4fdb-b3ca-bd5a394b2a0f.jpg?1793361211",
+"rarity": "c",
+"colors": "W",
+"cmc": 2.0,
+"type": "Sorcery"
+},
+{
+"name": "Qo'noS",
+"img": "https://cards.scryfall.io/normal/front/f/1/f1558d93-8a8a-45e0-bcdc-e6cd42f716dc.jpg?1792632963",
+"rarity": "c",
+"colors": "",
+"cmc": 0.0,
+"type": "Land \u2014 Planet"
+},
+{
+"name": "Reckless Impulse",
+"img": "https://cards.scryfall.io/normal/front/5/b/5bca43d8-7c69-47f4-8f82-48dd2b6a7cba.jpg?1785981560",
+"rarity": "c",
+"colors": "R",
+"cmc": 2.0,
+"type": "Sorcery"
+},
+{
+"name": "Relentless Drednok",
+"img": "https://cards.scryfall.io/normal/front/c/e/ce538db8-373d-4554-821e-cd96e795e37a.jpg?1786005690",
+"rarity": "c",
+"colors": "B",
+"cmc": 1.0,
+"type": "Artifact Creature \u2014 Robot"
+},
+{
+"name": "Risa",
+"img": "https://cards.scryfall.io/normal/front/c/8/c89e7680-9868-4fea-9aaf-6af03bfa0692.jpg?1792632968",
+"rarity": "c",
+"colors": "",
+"cmc": 0.0,
+"type": "Land \u2014 Planet"
+},
+{
+"name": "Rogue Artificial Intelligence",
+"img": "https://cards.scryfall.io/normal/front/e/d/edcce061-88c9-40bf-97f8-d0d3018e24dd.jpg?1785981516",
+"rarity": "c",
+"colors": "B",
+"cmc": 6.0,
+"type": "Artifact Creature \u2014 Construct"
+},
+{
+"name": "Romulus",
+"img": "https://cards.scryfall.io/normal/front/1/b/1bce111b-b07c-4589-9b6d-f0b5f320808c.jpg?1792632971",
+"rarity": "c",
+"colors": "",
+"cmc": 0.0,
+"type": "Land \u2014 Planet"
+},
+{
+"name": "Saurian Explorer",
+"img": "https://cards.scryfall.io/normal/front/1/9/197abe5e-cde2-4b29-a10f-d6b789776bfa.jpg?1785981598",
+"rarity": "c",
+"colors": "G",
+"cmc": 4.0,
+"type": "Creature \u2014 Dinosaur Scout"
+},
+{
+"name": "Savvy Profiteer",
+"img": "https://cards.scryfall.io/normal/front/8/2/8256376f-011f-4cc8-9be4-47f5121ca75e.jpg?1793359515",
+"rarity": "c",
+"colors": "R",
+"cmc": 2.0,
+"type": "Creature \u2014 Ferengi Rogue"
+},
+{
+"name": "Set Phasers to . . .",
+"img": "https://cards.scryfall.io/normal/front/5/4/54dbf416-973d-46c8-b9be-e863283d328b.jpg?1784036750",
+"rarity": "c",
+"colors": "W",
+"cmc": 1.0,
+"type": "Instant"
+},
+{
+"name": "Shields Up!",
+"img": "https://cards.scryfall.io/normal/front/0/b/0b60c9af-8ea9-491d-a4a4-226a2143e7f3.jpg?1785981369",
+"rarity": "c",
+"colors": "W",
+"cmc": 2.0,
+"type": "Instant"
+},
+{
+"name": "Shuttle Ace",
+"img": "https://cards.scryfall.io/normal/front/5/5/559f838a-24ac-4f18-8c40-23cfde6f65cc.jpg?1786005528",
+"rarity": "c",
+"colors": "W",
+"cmc": 5.0,
+"type": "Creature \u2014 Kelpien Pilot"
+},
+{
+"name": "Silicate Surveyor",
+"img": "https://cards.scryfall.io/normal/front/6/3/6359ab5d-4151-4a0c-af13-d59c1b381bb0.jpg?1786005521",
+"rarity": "c",
+"colors": "R",
+"cmc": 5.0,
+"type": "Creature \u2014 Tholian Scout"
+},
+{
+"name": "Starfleet Security",
+"img": "https://cards.scryfall.io/normal/front/6/2/62acde0e-791d-4259-83bc-3690e498f3b0.jpg?1793359516",
+"rarity": "c",
+"colors": "R",
+"cmc": 1.0,
+"type": "Creature \u2014 Human Officer"
+},
+{
+"name": "Starfleet Spanner Jockey",
+"img": "https://cards.scryfall.io/normal/front/1/6/16bc9660-2bef-4926-b0e6-f49b22817bea.jpg?1793361250",
+"rarity": "c",
+"colors": "U",
+"cmc": 2.0,
+"type": "Creature \u2014 Human Artificer"
+},
+{
+"name": "Stray from History",
+"img": "https://cards.scryfall.io/normal/front/a/a/aac57a7f-a28b-486a-8d85-c620702a9cc0.jpg?1793359454",
+"rarity": "c",
+"colors": "B",
+"cmc": 3.0,
+"type": "Sorcery"
+},
+{
+"name": "Suurok-Class Science Vessel",
+"img": "https://cards.scryfall.io/normal/front/7/6/7608943e-329e-41f9-b098-a0a94b01e6a1.jpg?1793361260",
+"rarity": "c",
+"colors": "U",
+"cmc": 3.0,
+"type": "Artifact \u2014 Spacecraft"
+},
+{
+"name": "Suus Mahna Practitioner",
+"img": "https://cards.scryfall.io/normal/front/c/b/cb204e41-06a9-4ad2-81f2-a4d62f771cfa.jpg?1793361270",
+"rarity": "c",
+"colors": "U",
+"cmc": 3.0,
+"type": "Creature \u2014 Vulcan Officer"
+},
+{
+"name": "Tactical Officer",
+"img": "https://cards.scryfall.io/normal/front/3/1/317704a8-a3c2-400c-bbe0-2cbc6fe10710.jpg?1785981383",
+"rarity": "c",
+"colors": "W",
+"cmc": 2.0,
+"type": "Creature \u2014 Human Officer"
+},
+{
+"name": "Tal Shiar Analyst",
+"img": "https://cards.scryfall.io/normal/front/6/6/66daae4f-8024-4d87-b42f-e5271d29e646.jpg?1793361345",
+"rarity": "c",
+"colors": "R",
+"cmc": 3.0,
+"type": "Creature \u2014 Romulan Scientist"
+},
+{
+"name": "Tal Shiar Operative",
+"img": "https://cards.scryfall.io/normal/front/e/b/ebe9c7bd-5528-41fd-9c51-2306086c7887.jpg?1793359459",
+"rarity": "c",
+"colors": "B",
+"cmc": 2.0,
+"type": "Creature \u2014 Romulan Officer Spy"
+},
+{
+"name": "Tea, Earl Grey, Hot",
+"img": "https://cards.scryfall.io/normal/front/2/8/289e8ebe-ab0f-466b-a4e6-d5cf8411e724.jpg?1793361401",
+"rarity": "c",
+"colors": "",
+"cmc": 2.0,
+"type": "Artifact \u2014 Food"
+},
+{
+"name": "Temporal Conqueror",
+"img": "https://cards.scryfall.io/normal/front/b/0/b0bb51a7-1ae2-45d0-8be9-5454a3c8f751.jpg?1793361377",
+"rarity": "c",
+"colors": "G",
+"cmc": 3.0,
+"type": "Creature \u2014 Na'kuhl Warrior"
+},
+{
+"name": "Tenacious Drone",
+"img": "https://cards.scryfall.io/normal/front/2/0/206ae042-09af-4fc1-8441-69cecdd087de.jpg?1793359485",
+"rarity": "c",
+"colors": "B",
+"cmc": 2.0,
+"type": "Artifact Creature \u2014 Borg"
+},
+{
+"name": "Tricorder",
+"img": "https://cards.scryfall.io/normal/front/3/c/3c872f02-80ac-49e3-a777-3526d35ad7cc.jpg?1792508457",
+"rarity": "c",
+"colors": "",
+"cmc": 1.0,
+"type": "Artifact \u2014 Equipment"
+},
+{
+"name": "Unexplored Territory",
+"img": "https://cards.scryfall.io/normal/front/c/a/ca1e60f1-11a9-4bb8-9f6e-5b652b49c517.jpg?1793361459",
+"rarity": "c",
+"colors": "",
+"cmc": 0.0,
+"type": "Land"
+},
+{
+"name": "Vexing Drone",
+"img": "https://cards.scryfall.io/normal/front/6/f/6f4b2476-8f93-4d4e-b664-233e82fcf212.jpg?1793361221",
+"rarity": "c",
+"colors": "W",
+"cmc": 2.0,
+"type": "Artifact Creature \u2014 Borg"
+},
+{
+"name": "Vulcan",
+"img": "https://cards.scryfall.io/normal/front/f/c/fc3fe0da-8d93-4f1c-9aad-c2fdc9fe34fc.jpg?1792632981",
+"rarity": "c",
+"colors": "",
+"cmc": 0.0,
+"type": "Land \u2014 Planet"
+},
+{
+"name": "Warp Core",
+"img": "https://cards.scryfall.io/normal/front/d/e/de8e2bde-b368-4d10-8409-86f5da6997f6.jpg?1793361423",
+"rarity": "c",
+"colors": "",
+"cmc": 2.0,
+"type": "Artifact"
+},
+{
+"name": "Xenobotanist",
+"img": "https://cards.scryfall.io/normal/front/2/0/20a97cda-42b2-44f1-8e77-f64dd1c98f6f.jpg?1785981613",
+"rarity": "c",
+"colors": "G",
+"cmc": 2.0,
+"type": "Creature \u2014 Vulcan Scientist"
+},
+{
+"name": "Xindi Surveyors",
+"img": "https://cards.scryfall.io/normal/front/8/0/803608aa-ae69-45d2-ae48-f1688d2a6a0d.jpg?1786005515",
+"rarity": "c",
+"colors": "G",
+"cmc": 3.0,
+"type": "Creature \u2014 Xindi Scientist"
+}
+],
+"e:trk r:u cn<=306 -t:basic": [
+{
+"name": "70,000 Light-Years from Home",
+"img": "https://cards.scryfall.io/normal/front/0/2/02080f42-863a-471b-992b-67e35ef1b7b7.jpg?1786005780",
+"rarity": "u",
+"colors": "W",
+"cmc": 2.0,
+"type": "Sorcery"
+},
+{
+"name": "Academy Instructor",
+"img": "https://cards.scryfall.io/normal/front/6/6/660ec8bc-dc03-4b42-84f3-091c19e2a853.jpg?1793188005",
+"rarity": "u",
+"colors": "R",
+"cmc": 3.0,
+"type": "Creature \u2014 Bolian Officer"
+},
+{
+"name": "Adversary by Algorithm",
+"img": "https://cards.scryfall.io/normal/front/4/1/41644f06-d08f-406c-a56a-47e1b5273982.jpg?1793013240",
+"rarity": "u",
+"colors": "G",
+"cmc": 3.0,
+"type": "Sorcery"
+},
+{
+"name": "Amok Time",
+"img": "https://cards.scryfall.io/normal/front/d/3/d31447b6-484f-4dda-b6af-ab068a84f896.jpg?1787205814",
+"rarity": "u",
+"colors": "G",
+"cmc": 3.0,
+"type": "Enchantment \u2014 Saga"
+},
+{
+"name": "Anthropological Mission",
+"img": "https://cards.scryfall.io/normal/front/9/3/93b458aa-a928-48ef-b685-1306cc65ad06.jpg?1793012962",
+"rarity": "u",
+"colors": "U",
+"cmc": 3.0,
+"type": "Enchantment"
+},
+{
+"name": "Artificial Anomaly",
+"img": "https://cards.scryfall.io/normal/front/7/d/7dfead74-0625-4f6a-b66b-6d5d363a387c.jpg?1793273918",
+"rarity": "u",
+"colors": "",
+"cmc": 0.0,
+"type": "Land"
+},
+{
+"name": "Assembly Specialist",
+"img": "https://cards.scryfall.io/normal/front/a/4/a4d339a5-198c-49bd-845e-2632476746e0.jpg?1793100612",
+"rarity": "u",
+"colors": "W",
+"cmc": 2.0,
+"type": "Artifact Creature \u2014 Borg"
+},
+{
+"name": "Bat'leth",
+"img": "https://cards.scryfall.io/normal/front/8/8/888e6e0f-43c3-4516-88ff-8a8d814478d4.jpg?1785981448",
+"rarity": "u",
+"colors": "B",
+"cmc": 3.0,
+"type": "Artifact \u2014 Equipment"
+},
+{
+"name": "Beckett Mariner, Impetuous Ensign",
+"img": "https://cards.scryfall.io/normal/front/f/2/f2001bbd-63ee-4a6e-8e01-3a91aaf1e3b9.jpg?1784065783",
+"rarity": "u",
+"colors": "R",
+"cmc": 2.0,
+"type": "Legendary Creature \u2014 Human Officer"
+},
+{
+"name": "Blastoneuron",
+"img": "https://cards.scryfall.io/normal/front/c/1/c1855a4c-c7d1-407c-b134-4c43968cbdd3.jpg?1792753729",
+"rarity": "u",
+"colors": "B",
+"cmc": 4.0,
+"type": "Creature \u2014 Jellyfish Leech"
+},
+{
+"name": "Brad Boimler, Eager Ensign",
+"img": "https://cards.scryfall.io/normal/front/a/6/a6bf1525-2212-46d0-ad4d-1dbaa2e3b3cd.jpg?1784036739",
+"rarity": "u",
+"colors": "W",
+"cmc": 2.0,
+"type": "Legendary Creature \u2014 Human Officer"
+},
+{
+"name": "Captain Michael Burnham",
+"img": "https://cards.scryfall.io/normal/front/e/1/e10d6d71-9360-4ecf-97c8-22afb22aaeb7.jpg?1792508221",
+"rarity": "u",
+"colors": "R",
+"cmc": 3.0,
+"type": "Legendary Creature \u2014 Human Officer"
+},
+{
+"name": "Cleveland Booker, Empath",
+"img": "https://cards.scryfall.io/normal/front/6/b/6b2e52e2-5cb9-4360-92d6-5c0d9e435d09.jpg?1792508285",
+"rarity": "u",
+"colors": "GR",
+"cmc": 4.0,
+"type": "Legendary Creature \u2014 Kwejian Rogue"
+},
+{
+"name": "Cloak and Phaser",
+"img": "https://cards.scryfall.io/normal/front/2/d/2d9fb7e7-582d-41e7-be9e-98372505ea44.jpg?1793187986",
+"rarity": "u",
+"colors": "U",
+"cmc": 9.0,
+"type": "Sorcery"
+},
+{
+"name": "Collective Drone",
+"img": "https://cards.scryfall.io/normal/front/6/5/65b74daa-4606-4118-9752-b0dcd7a3f486.jpg?1785981469",
+"rarity": "u",
+"colors": "B",
+"cmc": 2.0,
+"type": "Artifact Creature \u2014 Borg"
+},
+{
+"name": "Combadge",
+"img": "https://cards.scryfall.io/normal/front/8/b/8bcf6bb5-f689-4d61-8f69-3290eeab539d.jpg?1793359559",
+"rarity": "u",
+"colors": "",
+"cmc": 3.0,
+"type": "Artifact \u2014 Communicator Equipment"
+},
+{
+"name": "Command Subadjunct",
+"img": "https://cards.scryfall.io/normal/front/8/5/853bf74d-0b61-43df-9018-0b40b624a9d1.jpg?1792753641",
+"rarity": "u",
+"colors": "W",
+"cmc": 1.0,
+"type": "Artifact Creature \u2014 Borg"
+},
+{
+"name": "Commander Raffi Musiker",
+"img": "https://cards.scryfall.io/normal/front/7/e/7e60bd56-3da1-4211-b790-320471eef242.jpg?1793013565",
+"rarity": "u",
+"colors": "B",
+"cmc": 3.0,
+"type": "Legendary Creature \u2014 Human Officer"
+},
+{
+"name": "Conquest Mission",
+"img": "https://cards.scryfall.io/normal/front/f/9/f91755d7-6fb9-4caf-b4b4-f21ed5572d52.jpg?1792750872",
+"rarity": "u",
+"colors": "W",
+"cmc": 3.0,
+"type": "Enchantment"
+},
+{
+"name": "Constable Odo",
+"img": "https://cards.scryfall.io/normal/front/3/d/3df582e4-3bfb-4413-9b39-898f33a5c1fd.jpg?1792508297",
+"rarity": "u",
+"colors": "UW",
+"cmc": 5.0,
+"type": "Legendary Creature \u2014 Shapeshifter Detective"
+},
+{
+"name": "Culber and Stamets, Star-Crossed",
+"img": "https://cards.scryfall.io/normal/front/9/6/962752f7-5c94-41e4-ab7d-3e8741c7a502.jpg?1793290364",
+"rarity": "u",
+"colors": "G",
+"cmc": 4.0,
+"type": "Legendary Creature \u2014 Human Doctor Artificer"
+},
+{
+"name": "D'Ghor Bloodletter",
+"img": "https://cards.scryfall.io/normal/front/5/0/5075645d-ef69-4559-953e-c3140153bd75.jpg?1792753733",
+"rarity": "u",
+"colors": "B",
+"cmc": 3.0,
+"type": "Creature \u2014 Klingon Assassin"
+},
+{
+"name": "D'Vana Tendi, Optimistic Ensign",
+"img": "https://cards.scryfall.io/normal/front/2/0/206239ca-341a-4f07-8149-a24ccf20ee45.jpg?1792508323",
+"rarity": "u",
+"colors": "GU",
+"cmc": 3.0,
+"type": "Legendary Creature \u2014 Orion Scientist"
+},
+{
+"name": "Dal R'El, Augment Orphan",
+"img": "https://cards.scryfall.io/normal/front/0/d/0da52d3a-dd83-4662-8e6d-3f4d4d389c3d.jpg?1792508298",
+"rarity": "u",
+"colors": "GR",
+"cmc": 3.0,
+"type": "Legendary Creature \u2014 Human Mutant Rogue"
+},
+{
+"name": "Daniels, Temporal Agent",
+"img": "https://cards.scryfall.io/normal/front/b/6/b64dd792-7dc7-4d22-9776-9b9e25e1173d.jpg?1792508309",
+"rarity": "u",
+"colors": "BG",
+"cmc": 4.0,
+"type": "Legendary Creature \u2014 Human Advisor"
+},
+{
+"name": "Data, New Life",
+"img": "https://cards.scryfall.io/normal/front/9/6/96b7e757-c64d-48c8-bd9c-caad5f3c78fb.jpg?1792753877",
+"rarity": "u",
+"colors": "U",
+"cmc": 2.0,
+"type": "Legendary Artifact Creature \u2014 Android Scientist"
+},
+{
+"name": "David and Carol Marcus, Creators",
+"img": "https://cards.scryfall.io/normal/front/5/5/55d21155-647e-4892-b349-86b8d4e6d9b9.jpg?1793188281",
+"rarity": "u",
+"colors": "G",
+"cmc": 3.0,
+"type": "Legendary Creature \u2014 Human Scientist"
+},
+{
+"name": "De-evolve",
+"img": "https://cards.scryfall.io/normal/front/8/1/81d798f1-07dd-46b1-b0b3-411280a2e257.jpg?1793101370",
+"rarity": "u",
+"colors": "B",
+"cmc": 2.0,
+"type": "Enchantment \u2014 Aura"
+},
+{
+"name": "Dominion Saboteur",
+"img": "https://cards.scryfall.io/normal/front/2/0/207c4369-220a-4eff-81dc-65872d6fc264.jpg?1785981397",
+"rarity": "u",
+"colors": "U",
+"cmc": 5.0,
+"type": "Creature \u2014 Shapeshifter"
+},
+{
+"name": "Dr. McCoy, Surly Surgeon",
+"img": "https://cards.scryfall.io/normal/front/b/3/b300d814-cf74-44ba-b253-ec179ec54a20.jpg?1792668584",
+"rarity": "u",
+"colors": "W",
+"cmc": 4.0,
+"type": "Legendary Creature \u2014 Human Doctor"
+},
+{
+"name": "Energize",
+"img": "https://cards.scryfall.io/normal/front/2/4/24e72db3-a8d9-4553-92fe-ba6e40c4f62e.jpg?1792668391",
+"rarity": "u",
+"colors": "U",
+"cmc": 2.0,
+"type": "Sorcery"
+},
+{
+"name": "Ensign Pavel Chekov",
+"img": "https://cards.scryfall.io/normal/front/a/4/a441c12e-1a2f-4b04-83dd-407bf6040efe.jpg?1792753698",
+"rarity": "u",
+"colors": "U",
+"cmc": 4.0,
+"type": "Legendary Creature \u2014 Human Pilot"
+},
+{
+"name": "Enterprise NX-01",
+"img": "https://cards.scryfall.io/normal/front/3/8/385638fe-cafb-4541-ba37-19bc57520c48.jpg?1793100690",
+"rarity": "u",
+"colors": "U",
+"cmc": 4.0,
+"type": "Legendary Artifact \u2014 Spacecraft"
+},
+{
+"name": "Erica Ortegas, Plucky Pilot",
+"img": "https://cards.scryfall.io/normal/front/3/6/3667eb41-598e-4543-97ed-6da961f8b567.jpg?1793013175",
+"rarity": "u",
+"colors": "R",
+"cmc": 4.0,
+"type": "Legendary Creature \u2014 Human Pilot"
+},
+{
+"name": "Exploratory Mission",
+"img": "https://cards.scryfall.io/normal/front/6/1/61bb2ec5-5f04-4c34-ba72-7fa226922c5c.jpg?1793013181",
+"rarity": "u",
+"colors": "R",
+"cmc": 4.0,
+"type": "Enchantment"
+},
+{
+"name": "Gabriel Lorca, Mirror Menace",
+"img": "https://cards.scryfall.io/normal/front/a/9/a98d0f01-8e5e-4ff1-88e5-684b8f4c015c.jpg?1793100690",
+"rarity": "u",
+"colors": "B",
+"cmc": 5.0,
+"type": "Legendary Creature \u2014 Human Rogue Officer"
+},
+{
+"name": "Gaseous Anomaly",
+"img": "https://cards.scryfall.io/normal/front/e/6/e6974579-7e88-4d7f-9b05-93d08167cb17.jpg?1793361441",
+"rarity": "u",
+"colors": "",
+"cmc": 0.0,
+"type": "Land"
+},
+{
+"name": "Ghost of Illyria",
+"img": "https://cards.scryfall.io/normal/front/9/9/99830058-c97a-4326-8c2f-8658cf8a1561.jpg?1793359367",
+"rarity": "u",
+"colors": "W",
+"cmc": 4.0,
+"type": "Creature \u2014 Elemental Spirit"
+},
+{
+"name": "Gray and Adira, Forever Joined",
+"img": "https://cards.scryfall.io/normal/front/e/e/eede6822-c8bc-4344-81a9-bc608245d5b6.jpg?1792508333",
+"rarity": "u",
+"colors": "RU",
+"cmc": 4.0,
+"type": "Legendary Creature \u2014 Trill Human Officer"
+},
+{
+"name": "Hemmer, Fixing What Is Broken",
+"img": "https://cards.scryfall.io/normal/front/f/3/f3e730d7-3fd1-4bd2-a35b-6fb85bfd3c65.jpg?1792550956",
+"rarity": "u",
+"colors": "UW",
+"cmc": 2.0,
+"type": "Legendary Creature \u2014 Aenar Artificer"
+},
+{
+"name": "Highly Illogical",
+"img": "https://cards.scryfall.io/normal/front/1/1/11c94c5f-abf4-429e-8703-c5db9abd79bf.jpg?1784065440",
+"rarity": "u",
+"colors": "U",
+"cmc": 2.0,
+"type": "Instant"
+},
+{
+"name": "Hive Mind Coprocessor",
+"img": "https://cards.scryfall.io/normal/front/a/4/a4734c59-ff41-47ac-bbb4-c8c3bf052fe6.jpg?1785981497",
+"rarity": "u",
+"colors": "B",
+"cmc": 5.0,
+"type": "Artifact Creature \u2014 Borg"
+},
+{
+"name": "Hologram Janeway",
+"img": "https://cards.scryfall.io/normal/front/0/2/02d29047-a7b8-43fb-8b90-b35ba34da5f9.jpg?1793100636",
+"rarity": "u",
+"colors": "W",
+"cmc": 3.0,
+"type": "Legendary Artifact Creature \u2014 Illusion Officer"
+},
+{
+"name": "Hologram Stalker",
+"img": "https://cards.scryfall.io/normal/front/6/b/6bd8a87b-ca7a-4a15-b96f-1a673ee44f3e.jpg?1792668500",
+"rarity": "u",
+"colors": "G",
+"cmc": 6.0,
+"type": "Creature \u2014 Hirogen Warrior"
+},
+{
+"name": "Hoshi Sato, Exolinguist",
+"img": "https://cards.scryfall.io/normal/front/2/4/24589f4d-c530-4f6a-b2d0-450ef70fca71.jpg?1784065562",
+"rarity": "u",
+"colors": "U",
+"cmc": 5.0,
+"type": "Legendary Creature \u2014 Human Scientist"
+},
+{
+"name": "Impossible Choice",
+"img": "https://cards.scryfall.io/normal/front/6/c/6c5a87cf-7790-4335-8497-ff793bbdcb05.jpg?1793013157",
+"rarity": "u",
+"colors": "B",
+"cmc": 3.0,
+"type": "Instant"
+},
+{
+"name": "In the Pale Moonlight",
+"img": "https://cards.scryfall.io/normal/front/4/7/47c8262c-e0c6-4c1a-b1c1-3b5fe5252a9c.jpg?1784065713",
+"rarity": "u",
+"colors": "B",
+"cmc": 5.0,
+"type": "Enchantment \u2014 Saga"
+},
+{
+"name": "Isolinear Processor",
+"img": "https://cards.scryfall.io/normal/front/8/c/8c1a2c13-5e36-4707-9d90-18c2e58a2b26.jpg?1793273907",
+"rarity": "u",
+"colors": "",
+"cmc": 2.0,
+"type": "Artifact"
+},
+{
+"name": "Jake Sisko, War Correspondent",
+"img": "https://cards.scryfall.io/normal/front/9/e/9e47c6b6-f99b-46be-98a1-92c98416aefe.jpg?1793013276",
+"rarity": "u",
+"colors": "G",
+"cmc": 2.0,
+"type": "Legendary Creature \u2014 Human Citizen"
+},
+{
+"name": "Jett Reno, Problem Solver",
+"img": "https://cards.scryfall.io/normal/front/6/d/6dc34d44-397a-4dda-a8e3-0c2ff7da110f.jpg?1793511776",
+"rarity": "u",
+"colors": "U",
+"cmc": 2.0,
+"type": "Legendary Creature \u2014 Human Artificer"
+},
+{
+"name": "Khaaaaaaaaaaaannn!",
+"img": "https://cards.scryfall.io/normal/front/2/2/22c60c17-74ec-460b-bf7a-e56e42239826.jpg?1785981536",
+"rarity": "u",
+"colors": "R",
+"cmc": 1.0,
+"type": "Instant"
+},
+{
+"name": "Khan, Despot by Design",
+"img": "https://cards.scryfall.io/normal/front/f/d/fd283ef1-fd8c-4288-8efa-6e81c92b3415.jpg?1793013585",
+"rarity": "u",
+"colors": "R",
+"cmc": 5.0,
+"type": "Legendary Creature \u2014 Human Rogue"
+},
+{
+"name": "Kirk, Commanding Officer",
+"img": "https://cards.scryfall.io/normal/front/2/4/245d0430-0967-44f1-8c59-985104a8db30.jpg?1792508356",
+"rarity": "u",
+"colors": "RW",
+"cmc": 3.0,
+"type": "Legendary Creature \u2014 Human Officer"
+},
+{
+"name": "L'Rell, Fierce Visionary",
+"img": "https://cards.scryfall.io/normal/front/7/b/7b06bbb9-7c6d-4889-b55a-1de77c27fd18.jpg?1792508377",
+"rarity": "u",
+"colors": "BR",
+"cmc": 3.0,
+"type": "Legendary Creature \u2014 Klingon Warrior"
+},
+{
+"name": "La'An Noonien-Singh, Security",
+"img": "https://cards.scryfall.io/normal/front/a/f/afe08bef-b184-4b91-8d69-0101e183c3ff.jpg?1785981540",
+"rarity": "u",
+"colors": "R",
+"cmc": 4.0,
+"type": "Legendary Creature \u2014 Human Soldier"
+},
+{
+"name": "Locutus, the One Who Speaks",
+"img": "https://cards.scryfall.io/normal/front/2/9/296f1127-14a0-42c4-9e4a-c0d929720748.jpg?1792508366",
+"rarity": "u",
+"colors": "BW",
+"cmc": 2.0,
+"type": "Legendary Artifact Creature \u2014 Borg"
+},
+{
+"name": "Lore, Positronic Provocateur",
+"img": "https://cards.scryfall.io/normal/front/6/2/62afa55d-d4ba-48d5-9991-0f8408f9c92c.jpg?1792508378",
+"rarity": "u",
+"colors": "BU",
+"cmc": 3.0,
+"type": "Legendary Artifact Creature \u2014 Android Rogue"
+},
+{
+"name": "Mugato",
+"img": "https://cards.scryfall.io/normal/front/f/3/f3c68b20-f202-4d55-bef1-398d96e55c57.jpg?1785981595",
+"rarity": "u",
+"colors": "G",
+"cmc": 5.0,
+"type": "Creature \u2014 Ape Beast"
+},
+{
+"name": "Munitions Enthusiast",
+"img": "https://cards.scryfall.io/normal/front/6/d/6d73bb1c-39e3-429c-b6bb-96dae2254708.jpg?1785981544",
+"rarity": "u",
+"colors": "R",
+"cmc": 2.0,
+"type": "Creature \u2014 Klingon Warrior"
+},
+{
+"name": "Neelix, Moral Support",
+"img": "https://cards.scryfall.io/normal/front/0/9/09c0daa9-9eca-4817-a427-868d1efcfa20.jpg?1793359554",
+"rarity": "u",
+"colors": "G",
+"cmc": 2.0,
+"type": "Legendary Creature \u2014 Talaxian Advisor"
+},
+{
+"name": "Organic Avulsion Unit",
+"img": "https://cards.scryfall.io/normal/front/8/c/8cc06121-6ecd-44c3-90f9-34d492b031d4.jpg?1785981505",
+"rarity": "u",
+"colors": "B",
+"cmc": 3.0,
+"type": "Artifact Creature \u2014 Borg"
+},
+{
+"name": "Phlox, Unorthodox Doctor",
+"img": "https://cards.scryfall.io/normal/front/2/6/2695e76e-c27d-49fc-9ef2-d9eaff449f3d.jpg?1792508387",
+"rarity": "u",
+"colors": "GW",
+"cmc": 4.0,
+"type": "Legendary Creature \u2014 Denobulan Doctor"
+},
+{
+"name": "Picard, Leading by Example",
+"img": "https://cards.scryfall.io/normal/front/f/9/f9fa20c5-f241-4da2-9c99-c9b650095d74.jpg?1785981358",
+"rarity": "u",
+"colors": "W",
+"cmc": 2.0,
+"type": "Legendary Creature \u2014 Human Officer"
+},
+{
+"name": "Ravenous Cosmozoan",
+"img": "https://cards.scryfall.io/normal/front/8/e/8eeb471b-412d-4ea1-bec0-d7dd0a557d76.jpg?1793013221",
+"rarity": "u",
+"colors": "R",
+"cmc": 6.0,
+"type": "Creature \u2014 Fish"
+},
+{
+"name": "Red Alert!",
+"img": "https://cards.scryfall.io/normal/front/0/f/0f9b10d3-ba76-45ec-a85c-fb7b26da5561.jpg?1793274269",
+"rarity": "u",
+"colors": "R",
+"cmc": 3.0,
+"type": "Instant"
+},
+{
+"name": "Resistance Is Futile",
+"img": "https://cards.scryfall.io/normal/front/8/1/81d88257-466d-4729-862f-591885b3d875.jpg?1785981518",
+"rarity": "u",
+"colors": "B",
+"cmc": 2.0,
+"type": "Sorcery"
+},
+{
+"name": "Rules of Acquisition",
+"img": "https://cards.scryfall.io/normal/front/3/0/307c36ec-6fa1-4d4b-afcd-c3c83b876ee8.jpg?1793013546",
+"rarity": "u",
+"colors": "U",
+"cmc": 5.0,
+"type": "Sorcery"
+},
+{
+"name": "Rutherford, Upgraded Ensign",
+"img": "https://cards.scryfall.io/normal/front/1/6/16a4d8ed-a918-4dfe-9976-0b68adb26afa.jpg?1792753861",
+"rarity": "u",
+"colors": "W",
+"cmc": 3.0,
+"type": "Legendary Creature \u2014 Human Artificer"
+},
+{
+"name": "Saavik, Stoic Student",
+"img": "https://cards.scryfall.io/normal/front/3/7/3783c530-a2da-4dc1-811a-0a9a412c8e78.jpg?1785981363",
+"rarity": "u",
+"colors": "W",
+"cmc": 5.0,
+"type": "Legendary Creature \u2014 Vulcan Advisor"
+},
+{
+"name": "Sarcophagus, Ship of the Dead",
+"img": "https://cards.scryfall.io/normal/front/b/5/b5ea32b5-aa58-4f87-ac2e-4e3b8dd4a752.jpg?1793187110",
+"rarity": "u",
+"colors": "R",
+"cmc": 3.0,
+"type": "Legendary Artifact \u2014 Spacecraft"
+},
+{
+"name": "Saru, Unthreatened",
+"img": "https://cards.scryfall.io/normal/front/4/4/445de44d-8af9-4ea3-b165-9e8eb8939820.jpg?1793187139",
+"rarity": "u",
+"colors": "G",
+"cmc": 3.0,
+"type": "Legendary Creature \u2014 Kelpien Officer"
+},
+{
+"name": "Seven of Nine",
+"img": "https://cards.scryfall.io/normal/front/6/2/6204cfdb-6fb4-4030-96b6-9306c8266bcf.jpg?1793538768",
+"rarity": "u",
+"colors": "BU",
+"cmc": 4.0,
+"type": "Legendary Artifact Creature \u2014 Human Scientist"
+},
+{
+"name": "Sickbay",
+"img": "https://cards.scryfall.io/normal/front/0/5/05735357-3cca-42be-a3ae-5b4fc1fd5f47.jpg?1793359572",
+"rarity": "u",
+"colors": "",
+"cmc": 5.0,
+"type": "Artifact"
+},
+{
+"name": "Spatial Anomaly",
+"img": "https://cards.scryfall.io/normal/front/2/f/2f683f37-4291-410d-b179-ed6139c06877.jpg?1793108360",
+"rarity": "u",
+"colors": "",
+"cmc": 0.0,
+"type": "Land"
+},
+{
+"name": "Species 8472",
+"img": "https://cards.scryfall.io/normal/front/b/3/b3d74723-4c9e-4fe7-8276-05d5f1b7ba0c.jpg?1793273864",
+"rarity": "u",
+"colors": "G",
+"cmc": 6.0,
+"type": "Creature \u2014 Insect Beast"
+},
+{
+"name": "Spock, Always Your Friend",
+"img": "https://cards.scryfall.io/normal/front/1/b/1be731d5-8b21-4883-91c0-dd9070b1eadd.jpg?1792508391",
+"rarity": "u",
+"colors": "RU",
+"cmc": 2.0,
+"type": "Legendary Creature \u2014 Vulcan Human Scientist"
+},
+{
+"name": "Storied Veteran",
+"img": "https://cards.scryfall.io/normal/front/3/b/3b80995c-8e9a-4a9c-8854-59439a58166f.jpg?1792753937",
+"rarity": "u",
+"colors": "B",
+"cmc": 1.0,
+"type": "Creature \u2014 Klingon Advisor"
+},
+{
+"name": "Subspace Anomaly",
+"img": "https://cards.scryfall.io/normal/front/e/d/ed62600f-84ae-421e-970a-fd0682c8f280.jpg?1793108348",
+"rarity": "u",
+"colors": "",
+"cmc": 0.0,
+"type": "Land"
+},
+{
+"name": "Support Mission",
+"img": "https://cards.scryfall.io/normal/front/9/e/9e8b404c-6e2a-4966-ac4b-c9981c1c6fee.jpg?1785981605",
+"rarity": "u",
+"colors": "G",
+"cmc": 3.0,
+"type": "Enchantment"
+},
+{
+"name": "Sylvia Tilly, Joy of Discovery",
+"img": "https://cards.scryfall.io/normal/front/f/e/fe6e03b5-cd96-430b-9c74-96eca0212a81.jpg?1792989779",
+"rarity": "u",
+"colors": "G",
+"cmc": 3.0,
+"type": "Legendary Creature \u2014 Human Scientist Artificer"
+},
+{
+"name": "Syndicate Liquidators",
+"img": "https://cards.scryfall.io/normal/front/1/8/18bb2edd-8dee-4714-a707-6542b6ebbd53.jpg?1786005573",
+"rarity": "u",
+"colors": "G",
+"cmc": 5.0,
+"type": "Creature \u2014 Orion Pirate"
+},
+{
+"name": "Targ Wrangler",
+"img": "https://cards.scryfall.io/normal/front/e/a/eabc4252-cf58-48c3-9483-7862450e03d0.jpg?1793100726",
+"rarity": "u",
+"colors": "R",
+"cmc": 3.0,
+"type": "Creature \u2014 Klingon Warrior"
+},
+{
+"name": "Tell Me What You See",
+"img": "https://cards.scryfall.io/normal/front/e/3/e339c8fb-26d2-4514-aeb7-014274df0c9c.jpg?1793013584",
+"rarity": "u",
+"colors": "B",
+"cmc": 2.0,
+"type": "Enchantment"
+},
+{
+"name": "Temporal Anomaly",
+"img": "https://cards.scryfall.io/normal/front/d/2/d2000219-0a57-48e6-ab0f-d5ad0fb7bcf6.jpg?1793361445",
+"rarity": "u",
+"colors": "",
+"cmc": 0.0,
+"type": "Land"
+},
+{
+"name": "Test of Conviction",
+"img": "https://cards.scryfall.io/normal/front/8/3/837d7cec-f3f8-4555-86f2-c5ea1849d7d1.jpg?1792668317",
+"rarity": "u",
+"colors": "W",
+"cmc": 2.0,
+"type": "Sorcery"
+},
+{
+"name": "Test of Courage",
+"img": "https://cards.scryfall.io/normal/front/2/9/291b9b6b-54bf-4e71-98f1-cb9301ea0727.jpg?1792668501",
+"rarity": "u",
+"colors": "G",
+"cmc": 1.0,
+"type": "Instant"
+},
+{
+"name": "Test of Identity",
+"img": "https://cards.scryfall.io/normal/front/7/e/7e1c0423-bf58-47a1-a838-c15bbf40eaba.jpg?1793359534",
+"rarity": "u",
+"colors": "R",
+"cmc": 2.0,
+"type": "Instant"
+},
+{
+"name": "Test of Loyalty",
+"img": "https://cards.scryfall.io/normal/front/7/2/722eeb21-be3c-4ae6-abd2-c3281d53c035.jpg?1792753889",
+"rarity": "u",
+"colors": "B",
+"cmc": 1.0,
+"type": "Sorcery"
+},
+{
+"name": "Test of Priorities",
+"img": "https://cards.scryfall.io/normal/front/8/9/89e3ec23-e4dc-4d58-aeda-9f73ed4504a5.jpg?1793013095",
+"rarity": "u",
+"colors": "U",
+"cmc": 2.0,
+"type": "Instant"
+},
+{
+"name": "The Doctor, EMH",
+"img": "https://cards.scryfall.io/normal/front/8/f/8fbad0dd-5f74-40c0-9e3e-c06be8eabb14.jpg?1792508313",
+"rarity": "u",
+"colors": "GW",
+"cmc": 5.0,
+"type": "Legendary Artifact Creature \u2014 Illusion Doctor"
+},
+{
+"name": "The Duras Sisters",
+"img": "https://cards.scryfall.io/normal/front/7/e/7eb112eb-2abf-4ba3-b9bd-b45ffa80f7eb.jpg?1792508321",
+"rarity": "u",
+"colors": "BR",
+"cmc": 2.0,
+"type": "Legendary Creature \u2014 Klingon Warrior"
+},
+{
+"name": "The Measure of a Man",
+"img": "https://cards.scryfall.io/normal/front/e/9/e9e6b01d-7eb5-4632-9d51-0012b58006da.jpg?1793101356",
+"rarity": "u",
+"colors": "W",
+"cmc": 3.0,
+"type": "Enchantment \u2014 Saga"
+},
+{
+"name": "The Naked Time",
+"img": "https://cards.scryfall.io/normal/front/6/2/627c2ff6-88be-4c37-a676-0eddf453e8c6.jpg?1793359584",
+"rarity": "u",
+"colors": "R",
+"cmc": 2.0,
+"type": "Enchantment \u2014 Saga"
+},
+{
+"name": "The Traveler",
+"img": "https://cards.scryfall.io/normal/front/1/7/171932ba-26da-48e9-b8a2-c71aafe5c6a6.jpg?1792508396",
+"rarity": "u",
+"colors": "GU",
+"cmc": 2.0,
+"type": "Legendary Creature \u2014 Scout"
+},
+{
+"name": "There's Coffee in that Nebula",
+"img": "https://cards.scryfall.io/normal/front/8/d/8dd7e0c6-84f6-4570-af93-4c64e78c2868.jpg?1792668331",
+"rarity": "u",
+"colors": "W",
+"cmc": 2.0,
+"type": "Sorcery"
+},
+{
+"name": "Those Old Scientists",
+"img": "https://cards.scryfall.io/normal/front/4/4/44280b43-b07e-43a4-9ae3-2eac0baeb918.jpg?1792753712",
+"rarity": "u",
+"colors": "U",
+"cmc": 3.0,
+"type": "Enchantment \u2014 Saga"
+},
+{
+"name": "Transporter Malfunction",
+"img": "https://cards.scryfall.io/normal/front/8/5/85b108c3-00b5-4dfb-90de-57fa483c4926.jpg?1793274273",
+"rarity": "u",
+"colors": "R",
+"cmc": 2.0,
+"type": "Sorcery"
+},
+{
+"name": "Type-2 Phaser",
+"img": "https://cards.scryfall.io/normal/front/c/7/c704af22-7c42-45c7-b3a4-b414c4dd8e05.jpg?1792757435",
+"rarity": "u",
+"colors": "",
+"cmc": 2.0,
+"type": "Artifact \u2014 Equipment"
+},
+{
+"name": "U.S.S. Cerritos, Following Up",
+"img": "https://cards.scryfall.io/normal/front/7/6/76bf7521-5024-4fdc-9ea1-5e10f2647efb.jpg?1793361418",
+"rarity": "u",
+"colors": "",
+"cmc": 5.0,
+"type": "Legendary Artifact \u2014 Spacecraft"
+},
+{
+"name": "U.S.S. Excelsior, Cutting Edge",
+"img": "https://cards.scryfall.io/normal/front/d/e/de62b452-3780-4eeb-8163-f44176495615.jpg?1793100663",
+"rarity": "u",
+"colors": "W",
+"cmc": 4.0,
+"type": "Legendary Artifact \u2014 Spacecraft"
+},
+{
+"name": "U.S.S. Voyager, Lone Wanderer",
+"img": "https://cards.scryfall.io/normal/front/a/a/aaf8a0b2-c6cb-41cb-913d-7ae1d75e555d.jpg?1793274284",
+"rarity": "u",
+"colors": "G",
+"cmc": 4.0,
+"type": "Legendary Artifact \u2014 Spacecraft"
+},
+{
+"name": "Una Chin-Riley, Number One",
+"img": "https://cards.scryfall.io/normal/front/5/5/5585c90d-3fe7-41f4-9728-36b9410ecc53.jpg?1792668590",
+"rarity": "u",
+"colors": "W",
+"cmc": 5.0,
+"type": "Legendary Creature \u2014 Illyrian Officer"
+},
+{
+"name": "V'Ger, the Intruder",
+"img": "https://cards.scryfall.io/normal/front/b/0/b082d454-d331-4960-8120-754f107ffa42.jpg?1785981430",
+"rarity": "u",
+"colors": "U",
+"cmc": 7.0,
+"type": "Legendary Artifact Creature \u2014 Construct"
+},
+{
+"name": "Vash, Freelance Archaeologist",
+"img": "https://cards.scryfall.io/normal/front/d/1/d1f51765-f336-4ca2-a0f5-e42dc352c0fa.jpg?1792508403",
+"rarity": "u",
+"colors": "BG",
+"cmc": 3.0,
+"type": "Legendary Creature \u2014 Human Rogue Scientist"
+},
+{
+"name": "Vengeance Mission",
+"img": "https://cards.scryfall.io/normal/front/0/5/059e3331-43bc-43a8-90e9-86fef37e032a.jpg?1793187091",
+"rarity": "u",
+"colors": "B",
+"cmc": 3.0,
+"type": "Enchantment"
+},
+{
+"name": "Vulcan Mind-Meld",
+"img": "https://cards.scryfall.io/normal/front/d/d/dd6c0c12-01b8-4f68-9401-7430a7f94bf7.jpg?1793274240",
+"rarity": "u",
+"colors": "U",
+"cmc": 1.0,
+"type": "Sorcery"
+},
+{
+"name": "Warp Speed",
+"img": "https://cards.scryfall.io/normal/front/f/d/fdb5b940-9f62-47ad-8e80-5996daad0c9b.jpg?1793188026",
+"rarity": "u",
+"colors": "G",
+"cmc": 3.0,
+"type": "Enchantment"
+},
+{
+"name": "Worf, Honor-Bound Warrior",
+"img": "https://cards.scryfall.io/normal/front/b/2/b2d1955f-e834-4157-a139-9b6ec94bcd2a.jpg?1792508408",
+"rarity": "u",
+"colors": "RW",
+"cmc": 2.0,
+"type": "Legendary Creature \u2014 Klingon Warrior Officer"
+},
+{
+"name": "Zefram Cochrane, Warp Pioneer",
+"img": "https://cards.scryfall.io/normal/front/4/3/43ce2e91-9dce-4e86-a4b8-8d21e4e368ea.jpg?1794222434",
+"rarity": "u",
+"colors": "U",
+"cmc": 3.0,
+"type": "Legendary Creature \u2014 Human Pilot"
+},
+{
+"name": "Zero, Incorporeal Sensate",
+"img": "https://cards.scryfall.io/normal/front/9/3/93f616fe-6906-4e5d-b9fe-b432cccdb0ec.jpg?1792508418",
+"rarity": "u",
+"colors": "BW",
+"cmc": 3.0,
+"type": "Legendary Artifact Creature \u2014 Medusan Scientist"
+}
+],
+"e:trk r:r cn<=306 -t:basic": [
+{
+"name": "All Good Things...",
+"img": "https://cards.scryfall.io/normal/front/f/e/fe5dda31-159c-49c7-962e-a04b771256ea.jpg?1794221889",
+"rarity": "r",
+"colors": "GU",
+"cmc": 5.0,
+"type": "Enchantment \u2014 Saga"
+},
+{
+"name": "Antagonist Incorporator",
+"img": "https://cards.scryfall.io/normal/front/6/3/63918e59-0c03-4d98-9216-e58ee157b7ea.jpg?1792668297",
+"rarity": "r",
+"colors": "W",
+"cmc": 2.0,
+"type": "Artifact Creature \u2014 Borg"
+},
+{
+"name": "Armus, Skin of Evil",
+"img": "https://cards.scryfall.io/normal/front/c/3/c3ba1e0d-5e3d-4fa7-9b58-5b90944b43c5.jpg?1793013559",
+"rarity": "r",
+"colors": "B",
+"cmc": 7.0,
+"type": "Legendary Creature \u2014 Ooze Horror"
+},
+{
+"name": "Blood Crypt",
+"img": "https://cards.scryfall.io/normal/front/1/b/1b7eb998-3ec0-4cbc-a416-5a1e3e5a7316.jpg?1784036817",
+"rarity": "r",
+"colors": "",
+"cmc": 0.0,
+"type": "Land \u2014 Swamp Mountain"
+},
+{
+"name": "Branching Timeline",
+"img": "https://cards.scryfall.io/normal/front/4/a/4a2231ff-677d-4041-9413-b8d683846920.jpg?1793013249",
+"rarity": "r",
+"colors": "G",
+"cmc": 8.0,
+"type": "Sorcery"
+},
+{
+"name": "Brazen Bluff",
+"img": "https://cards.scryfall.io/normal/front/5/b/5b306901-1bba-488b-866e-83aa162dab5a.jpg?1793274251",
+"rarity": "r",
+"colors": "R",
+"cmc": 2.0,
+"type": "Instant"
+},
+{
+"name": "Breeding Pool",
+"img": "https://cards.scryfall.io/normal/front/6/3/63e4dc07-c742-41bd-8301-861637908fd1.jpg?1784036820",
+"rarity": "r",
+"colors": "",
+"cmc": 0.0,
+"type": "Land \u2014 Forest Island"
+},
+{
+"name": "Captain Benjamin Sisko",
+"img": "https://cards.scryfall.io/normal/front/5/1/51338fb2-13a3-41b8-981f-05fa35e87e2e.jpg?1793538714",
+"rarity": "r",
+"colors": "W",
+"cmc": 2.0,
+"type": "Legendary Creature \u2014 Human Officer"
+},
+{
+"name": "Captain Jonathan Archer",
+"img": "https://cards.scryfall.io/normal/front/a/4/a4518ea3-5f56-4f1d-9024-2bf06ac98786.jpg?1792508262",
+"rarity": "r",
+"colors": "G",
+"cmc": 3.0,
+"type": "Legendary Creature \u2014 Human Officer"
+},
+{
+"name": "Captain Pike, Fullness of Time",
+"img": "https://cards.scryfall.io/normal/front/7/4/743be4c4-5c91-42bb-9942-115e903041a9.jpg?1792508262",
+"rarity": "r",
+"colors": "G",
+"cmc": 3.0,
+"type": "Legendary Creature \u2014 Human Officer Scout"
+},
+{
+"name": "Collation Trimatrix",
+"img": "https://cards.scryfall.io/normal/front/9/2/92c19351-0592-4269-90f4-2475d5529400.jpg?1793359423",
+"rarity": "r",
+"colors": "B",
+"cmc": 1.0,
+"type": "Artifact Creature \u2014 Borg"
+},
+{
+"name": "D-7 Battle Cruiser",
+"img": "https://cards.scryfall.io/normal/front/6/c/6c22998d-7bd7-433d-95b8-50f2fd8b7b7f.jpg?1792508232",
+"rarity": "r",
+"colors": "R",
+"cmc": 2.0,
+"type": "Artifact \u2014 Spacecraft"
+},
+{
+"name": "Dathon, His Heart Open",
+"img": "https://cards.scryfall.io/normal/front/f/2/f2fe4663-eaaf-42c3-90f9-07e68129352c.jpg?1793187171",
+"rarity": "r",
+"colors": "GRU",
+"cmc": 3.0,
+"type": "Legendary Creature \u2014 Tamarian Officer"
+},
+{
+"name": "Deanna Troi, Psychic Counsel",
+"img": "https://cards.scryfall.io/normal/front/1/a/1a027761-84e7-4cbf-a629-ae9bd3d8467b.jpg?1793100632",
+"rarity": "r",
+"colors": "W",
+"cmc": 2.0,
+"type": "Legendary Creature \u2014 Betazoid Human Advisor"
+},
+{
+"name": "Deep Space Scan",
+"img": "https://cards.scryfall.io/normal/front/1/5/15ffeda3-28ac-4adf-9844-d7b051aae227.jpg?1792508172",
+"rarity": "r",
+"colors": "U",
+"cmc": 6.0,
+"type": "Sorcery"
+},
+{
+"name": "Dominion Infiltration",
+"img": "https://cards.scryfall.io/normal/front/3/8/38b7cc7c-e6f0-4460-83c0-0bcd1ab5b4cf.jpg?1793274258",
+"rarity": "r",
+"colors": "R",
+"cmc": 3.0,
+"type": "Sorcery"
+},
+{
+"name": "Dr. Leonard \"Bones\" McCoy",
+"img": "https://cards.scryfall.io/normal/front/d/8/d8593bf7-5248-4f4a-bf8b-9816d2f76c6b.jpg?1793187127",
+"rarity": "r",
+"colors": "G",
+"cmc": 3.0,
+"type": "Legendary Creature \u2014 Human Doctor"
+},
+{
+"name": "Elim Garak, Simple Tailor",
+"img": "https://cards.scryfall.io/normal/front/1/1/113bd51a-dfbb-4106-adf3-e567057fcd06.jpg?1792668600",
+"rarity": "r",
+"colors": "B",
+"cmc": 3.0,
+"type": "Legendary Creature \u2014 Cardassian Rogue"
+},
+{
+"name": "Encounter the Unknown",
+"img": "https://cards.scryfall.io/normal/front/9/a/9a49f66c-7017-4ddd-8787-21d68fe1bff5.jpg?1793274490",
+"rarity": "r",
+"colors": "R",
+"cmc": 3.0,
+"type": "Instant"
+},
+{
+"name": "Engineered Explosives",
+"img": "https://cards.scryfall.io/normal/front/e/f/ef2d8db7-3f86-4d87-97ca-368444dc7f16.jpg?1792508441",
+"rarity": "r",
+"colors": "",
+"cmc": 0.0,
+"type": "Artifact"
+},
+{
+"name": "Federation Outpost",
+"img": "https://cards.scryfall.io/normal/front/0/2/02e368bd-ece8-4201-8d1a-4c5287d5cfee.jpg?1792632946",
+"rarity": "r",
+"colors": "",
+"cmc": 0.0,
+"type": "Land"
+},
+{
+"name": "Federation Resupply",
+"img": "https://cards.scryfall.io/normal/front/5/6/5626c58f-9245-437a-9844-b023320cf709.jpg?1793273787",
+"rarity": "r",
+"colors": "W",
+"cmc": 2.0,
+"type": "Sorcery"
+},
+{
+"name": "General Chang, Cold Warrior",
+"img": "https://cards.scryfall.io/normal/front/c/4/c46a0910-215c-4757-8bfe-7eca479157a5.jpg?1786396042",
+"rarity": "r",
+"colors": "B",
+"cmc": 1.0,
+"type": "Legendary Creature \u2014 Klingon Warrior Officer"
+},
+{
+"name": "Genesis Device",
+"img": "https://cards.scryfall.io/normal/front/6/a/6a5b94ba-ac1f-478e-981f-7dfc31ad02f9.jpg?1793188016",
+"rarity": "r",
+"colors": "G",
+"cmc": 3.0,
+"type": "Legendary Artifact"
+},
+{
+"name": "Godless Shrine",
+"img": "https://cards.scryfall.io/normal/front/8/f/8fbd1ae0-3d4c-492a-a1ea-85a95fa3d7b6.jpg?1784036826",
+"rarity": "r",
+"colors": "",
+"cmc": 0.0,
+"type": "Land \u2014 Plains Swamp"
+},
+{
+"name": "Gowron, Eager for Battle",
+"img": "https://cards.scryfall.io/normal/front/d/6/d60613c2-5655-4051-babd-fc0f3a73fc77.jpg?1792508332",
+"rarity": "r",
+"colors": "BR",
+"cmc": 4.0,
+"type": "Legendary Creature \u2014 Klingon Warrior"
+},
+{
+"name": "Grand Nagus Zek",
+"img": "https://cards.scryfall.io/normal/front/4/7/47488f1e-512d-4dc6-a82d-1ead24d3276a.jpg?1793013572",
+"rarity": "r",
+"colors": "B",
+"cmc": 3.0,
+"type": "Legendary Creature \u2014 Ferengi Noble"
+},
+{
+"name": "Gwyndala, the Progeny",
+"img": "https://cards.scryfall.io/normal/front/a/8/a82f5db5-787e-4e4a-ab3c-4a488c6f4990.jpg?1793187993",
+"rarity": "r",
+"colors": "U",
+"cmc": 2.0,
+"type": "Legendary Creature \u2014 Vau-N'Akat Advisor"
+},
+{
+"name": "H.M.S. Bounty, Unlikely Timeship",
+"img": "https://cards.scryfall.io/normal/front/d/7/d75f0991-39a3-474e-8c01-9b3363c41a9f.jpg?1793013750",
+"rarity": "r",
+"colors": "U",
+"cmc": 5.0,
+"type": "Legendary Artifact \u2014 Spacecraft"
+},
+{
+"name": "Hallowed Fountain",
+"img": "https://cards.scryfall.io/normal/front/b/7/b7285986-7e08-4969-86ef-452dc5bfdd9f.jpg?1784036830",
+"rarity": "r",
+"colors": "",
+"cmc": 0.0,
+"type": "Land \u2014 Plains Island"
+},
+{
+"name": "Hit It!",
+"img": "https://cards.scryfall.io/normal/front/6/2/6266506f-fabf-4b53-8f93-6e2115a3e5a4.jpg?1795256865",
+"rarity": "r",
+"colors": "GR",
+"cmc": 3.0,
+"type": "Enchantment"
+},
+{
+"name": "Holo-Engineer",
+"img": "https://cards.scryfall.io/normal/front/a/c/acfaf5f3-a4f5-418a-a29a-211b33bf18ee.jpg?1793100831",
+"rarity": "r",
+"colors": "G",
+"cmc": 4.0,
+"type": "Creature \u2014 Human Artificer"
+},
+{
+"name": "Kai Winn, Faithless Leader",
+"img": "https://cards.scryfall.io/normal/front/9/7/973ab6cd-fc23-4816-aa08-f77c93e1b1d6.jpg?1793013575",
+"rarity": "r",
+"colors": "B",
+"cmc": 2.0,
+"type": "Legendary Creature \u2014 Bajoran Cleric"
+},
+{
+"name": "Kira Nerys, Firebrand",
+"img": "https://cards.scryfall.io/normal/front/8/1/81ad6427-e730-47c9-8310-6d3ca4b10c82.jpg?1793013295",
+"rarity": "r",
+"colors": "RW",
+"cmc": 3.0,
+"type": "Legendary Creature \u2014 Bajoran Soldier"
+},
+{
+"name": "Live Long and Prosper",
+"img": "https://cards.scryfall.io/normal/front/0/f/0fc50ffc-3b4d-4fb3-898f-c308a63eb6e9.jpg?1792508356",
+"rarity": "r",
+"colors": "UW",
+"cmc": 7.0,
+"type": "Sorcery"
+},
+{
+"name": "Lt. Cmdr. Geordi La Forge",
+"img": "https://cards.scryfall.io/normal/front/3/a/3a558d82-7efd-49b3-9f7b-ace639b44a35.jpg?1792508185",
+"rarity": "r",
+"colors": "U",
+"cmc": 3.0,
+"type": "Legendary Creature \u2014 Human Artificer"
+},
+{
+"name": "Lwaxana Troi, Charming Guest",
+"img": "https://cards.scryfall.io/normal/front/1/9/19bf2f2f-4be2-4958-bfab-eb46c9ca1995.jpg?1793013189",
+"rarity": "r",
+"colors": "R",
+"cmc": 2.0,
+"type": "Legendary Creature \u2014 Betazoid Advisor"
+},
+{
+"name": "MACO Strike Team",
+"img": "https://cards.scryfall.io/normal/front/9/8/98a38e3f-e5ff-402f-9bcd-a03edc264688.jpg?1793188018",
+"rarity": "r",
+"colors": "G",
+"cmc": 1.0,
+"type": "Creature \u2014 Human Soldier"
+},
+{
+"name": "Miles O'Brien, Transporter Ops",
+"img": "https://cards.scryfall.io/normal/front/e/4/e4f041b3-e785-45ba-9a7e-33878614d3b0.jpg?1793361164",
+"rarity": "r",
+"colors": "W",
+"cmc": 3.0,
+"type": "Legendary Creature \u2014 Human Artificer"
+},
+{
+"name": "Mirror Universe Intrusion",
+"img": "https://cards.scryfall.io/normal/front/3/5/3507f99b-15fb-4f66-9484-8e8115e7f5de.jpg?1792668526",
+"rarity": "r",
+"colors": "BU",
+"cmc": 3.0,
+"type": "Sorcery"
+},
+{
+"name": "Ni'Var Science Academy",
+"img": "https://cards.scryfall.io/normal/front/a/7/a785dcd0-2df5-4d31-a01a-61fa7a1f1806.jpg?1793273928",
+"rarity": "r",
+"colors": "",
+"cmc": 0.0,
+"type": "Land"
+},
+{
+"name": "Nog, Ambitious Cadet",
+"img": "https://cards.scryfall.io/normal/front/b/5/b513dd60-8573-467b-9c6a-855a0ba86fca.jpg?1793101384",
+"rarity": "r",
+"colors": "BG",
+"cmc": 2.0,
+"type": "Legendary Creature \u2014 Ferengi Rogue"
+},
+{
+"name": "Nyota Uhura, Communications",
+"img": "https://cards.scryfall.io/normal/front/b/0/b04066ef-ad43-4b40-b4ae-5d94f154261f.jpg?1792508198",
+"rarity": "r",
+"colors": "U",
+"cmc": 3.0,
+"type": "Legendary Creature \u2014 Human Officer"
+},
+{
+"name": "Overflow Submatrix",
+"img": "https://cards.scryfall.io/normal/front/7/e/7e5654a7-ce83-4801-8978-7294a39dbef8.jpg?1793100705",
+"rarity": "r",
+"colors": "B",
+"cmc": 3.0,
+"type": "Artifact Creature \u2014 Borg"
+},
+{
+"name": "Overgrown Tomb",
+"img": "https://cards.scryfall.io/normal/front/a/d/ad7e18e2-c033-4b6c-86e8-d0e5cc824cfd.jpg?1793894789",
+"rarity": "r",
+"colors": "",
+"cmc": 0.0,
+"type": "Land \u2014 Swamp Forest"
+},
+{
+"name": "Pah-Wraith",
+"img": "https://cards.scryfall.io/normal/front/2/4/24c7e179-c016-4db8-ad8b-aa5629152b5c.jpg?1793013595",
+"rarity": "r",
+"colors": "R",
+"cmc": 7.0,
+"type": "Creature \u2014 Wraith"
+},
+{
+"name": "Peace in Our Time",
+"img": "https://cards.scryfall.io/normal/front/9/d/9dd522dd-a894-496e-9d31-68583dba7ecc.jpg?1792508151",
+"rarity": "r",
+"colors": "W",
+"cmc": 4.0,
+"type": "Enchantment"
+},
+{
+"name": "Primary Unimatrix Adjunct",
+"img": "https://cards.scryfall.io/normal/front/b/9/b94a582c-11bb-4463-a826-bd0c79366752.jpg?1792753859",
+"rarity": "r",
+"colors": "W",
+"cmc": 4.0,
+"type": "Artifact Creature \u2014 Borg"
+},
+{
+"name": "Q Continuum",
+"img": "https://cards.scryfall.io/normal/front/c/d/cd424080-e8ad-4a56-a820-20d8534fba31.jpg?1793447127",
+"rarity": "r",
+"colors": "",
+"cmc": 0.0,
+"type": "Land"
+},
+{
+"name": "Quark's Bar",
+"img": "https://cards.scryfall.io/normal/front/8/4/8422ee4a-9845-429d-bda8-74852168dcba.jpg?1792632965",
+"rarity": "r",
+"colors": "",
+"cmc": 0.0,
+"type": "Land"
+},
+{
+"name": "Replicator",
+"img": "https://cards.scryfall.io/normal/front/a/e/ae846f45-d87b-47d4-87f6-2d9aa19c3c40.jpg?1792508444",
+"rarity": "r",
+"colors": "",
+"cmc": 2.0,
+"type": "Artifact"
+},
+{
+"name": "Romulan Bird-of-Prey",
+"img": "https://cards.scryfall.io/normal/front/6/a/6a461d90-6b7b-4777-958a-8a5d8365ad8c.jpg?1792508202",
+"rarity": "r",
+"colors": "U",
+"cmc": 2.0,
+"type": "Artifact \u2014 Spacecraft"
+},
+{
+"name": "Sacred Foundry",
+"img": "https://cards.scryfall.io/normal/front/a/7/a7758cc6-4e18-48a5-8720-5f42b5cd9d31.jpg?1784036842",
+"rarity": "r",
+"colors": "",
+"cmc": 0.0,
+"type": "Land \u2014 Mountain Plains"
+},
+{
+"name": "Salt Vampire",
+"img": "https://cards.scryfall.io/normal/front/7/8/78faba81-01a3-489f-927e-1adaa8fe4436.jpg?1784036770",
+"rarity": "r",
+"colors": "B",
+"cmc": 2.0,
+"type": "Creature \u2014 Vampire Shapeshifter"
+},
+{
+"name": "Sarek, Federation Ambassador",
+"img": "https://cards.scryfall.io/normal/front/9/4/94ad9063-9663-49d8-b7ba-05be865bd20a.jpg?1793273885",
+"rarity": "r",
+"colors": "GUW",
+"cmc": 4.0,
+"type": "Legendary Creature \u2014 Vulcan Advisor"
+},
+{
+"name": "Sela, Tal Shiar Paradox",
+"img": "https://cards.scryfall.io/normal/front/c/b/cb680a44-3395-4c96-a73d-af1e0b7b8a9f.jpg?1793101376",
+"rarity": "r",
+"colors": "B",
+"cmc": 4.0,
+"type": "Legendary Creature \u2014 Romulan Human Rogue"
+},
+{
+"name": "Stable Wormhole",
+"img": "https://cards.scryfall.io/normal/front/c/6/c6fc3447-55de-4f5d-8d06-8d9e2ff4d5d0.jpg?1793274281",
+"rarity": "r",
+"colors": "G",
+"cmc": 3.0,
+"type": "Enchantment"
+},
+{
+"name": "Steam Vents",
+"img": "https://cards.scryfall.io/normal/front/a/8/a83903c7-fd51-4526-aed2-359e946fea36.jpg?1784036844",
+"rarity": "r",
+"colors": "",
+"cmc": 0.0,
+"type": "Land \u2014 Island Mountain"
+},
+{
+"name": "Stomping Ground",
+"img": "https://cards.scryfall.io/normal/front/1/e/1ee8255a-44f6-4faa-9843-15432bf751ea.jpg?1784065855",
+"rarity": "r",
+"colors": "",
+"cmc": 0.0,
+"type": "Land \u2014 Mountain Forest"
+},
+{
+"name": "Subcommander T'Pol",
+"img": "https://cards.scryfall.io/normal/front/7/d/7d90016d-c2cb-457b-9d97-c3b9411c46e3.jpg?1793013074",
+"rarity": "r",
+"colors": "U",
+"cmc": 3.0,
+"type": "Legendary Creature \u2014 Vulcan Scientist"
+},
+{
+"name": "Sulu, Space Swashbuckler",
+"img": "https://cards.scryfall.io/normal/front/9/b/9b16f967-4bc5-4508-8433-b46323ce2e71.jpg?1793101366",
+"rarity": "r",
+"colors": "W",
+"cmc": 2.0,
+"type": "Legendary Creature \u2014 Human Pilot"
+},
+{
+"name": "Tasha Yar, Out of Time",
+"img": "https://cards.scryfall.io/normal/front/5/f/5f6cbe6c-5cd8-4eec-82b7-25d5bf5641c0.jpg?1793100738",
+"rarity": "r",
+"colors": "R",
+"cmc": 2.0,
+"type": "Legendary Creature \u2014 Human Officer"
+},
+{
+"name": "Temple Garden",
+"img": "https://cards.scryfall.io/normal/front/b/9/b9b0589d-f327-46a7-8bac-06b7654c547a.jpg?1784036854",
+"rarity": "r",
+"colors": "",
+"cmc": 0.0,
+"type": "Land \u2014 Forest Plains"
+},
+{
+"name": "The Caretaker",
+"img": "https://cards.scryfall.io/normal/front/e/c/ec6a1967-78fc-4ef4-9816-6d9a9dde61fb.jpg?1793538731",
+"rarity": "r",
+"colors": "U",
+"cmc": 6.0,
+"type": "Legendary Creature \u2014 Elemental"
+},
+{
+"name": "The City on the Edge of Forever",
+"img": "https://cards.scryfall.io/normal/front/a/a/aac6f64d-d39a-4994-bc70-6b477b2640f8.jpg?1787205815",
+"rarity": "r",
+"colors": "BW",
+"cmc": 5.0,
+"type": "Enchantment \u2014 Saga"
+},
+{
+"name": "The Destruction of Praxis",
+"img": "https://cards.scryfall.io/normal/front/3/d/3d33ac2a-73a9-4804-bf9f-c8cf4eea1c76.jpg?1793187997",
+"rarity": "r",
+"colors": "B",
+"cmc": 5.0,
+"type": "Sorcery"
+},
+{
+"name": "The Holodeck",
+"img": "https://cards.scryfall.io/normal/front/5/7/57e830f5-564d-4899-87c0-74192c561fc8.jpg?1792508432",
+"rarity": "r",
+"colors": "",
+"cmc": 7.0,
+"type": "Legendary Artifact"
+},
+{
+"name": "The Inner Light",
+"img": "https://cards.scryfall.io/normal/front/a/f/af92a773-b237-4cd8-b50d-4f7c3b9290ed.jpg?1792753772",
+"rarity": "r",
+"colors": "GW",
+"cmc": 5.0,
+"type": "Enchantment \u2014 Saga"
+},
+{
+"name": "The Needs of the Many",
+"img": "https://cards.scryfall.io/normal/front/c/7/c779279f-681b-4107-b62c-5202c544d3e8.jpg?1793187981",
+"rarity": "r",
+"colors": "W",
+"cmc": 2.0,
+"type": "Instant"
+},
+{
+"name": "The Unicomplex",
+"img": "https://cards.scryfall.io/normal/front/4/c/4c881efb-d55b-45fe-9e5a-8a61aec6fbbb.jpg?1792632978",
+"rarity": "r",
+"colors": "",
+"cmc": 0.0,
+"type": "Land"
+},
+{
+"name": "The Wrath of Khan",
+"img": "https://cards.scryfall.io/normal/front/4/2/426d627e-bb88-4879-8d9f-db1babf22b15.jpg?1792510667",
+"rarity": "r",
+"colors": "R",
+"cmc": 3.0,
+"type": "Enchantment \u2014 Saga"
+},
+{
+"name": "Troubling Tribbles",
+"img": "https://cards.scryfall.io/normal/front/0/a/0af3e535-83e6-422b-85c5-39d830cb072c.jpg?1792508160",
+"rarity": "r",
+"colors": "W",
+"cmc": 3.0,
+"type": "Creature \u2014 Tribble"
+},
+{
+"name": "U.S.S. Discovery, at Black Alert",
+"img": "https://cards.scryfall.io/normal/front/6/9/69b1f87f-ff02-4945-9f07-18dab5035e2d.jpg?1792508275",
+"rarity": "r",
+"colors": "G",
+"cmc": 5.0,
+"type": "Legendary Artifact \u2014 Spacecraft"
+},
+{
+"name": "U.S.S. Enterprise-D, Galaxy-Class",
+"img": "https://cards.scryfall.io/normal/front/0/5/057a4413-6a17-491e-bfd7-6cd427b1a442.jpg?1784078038",
+"rarity": "r",
+"colors": "",
+"cmc": 3.0,
+"type": "Legendary Artifact \u2014 Spacecraft"
+},
+{
+"name": "U.S.S. Reliant, From Hell's Heart",
+"img": "https://cards.scryfall.io/normal/front/a/4/a4c6fc55-f585-4529-b549-31d4d838c9af.jpg?1792551037",
+"rarity": "r",
+"colors": "B",
+"cmc": 4.0,
+"type": "Legendary Artifact \u2014 Spacecraft"
+},
+{
+"name": "Watery Grave",
+"img": "https://cards.scryfall.io/normal/front/5/5/5525d6a6-e532-4047-9da4-bfae7927fecc.jpg?1784036860",
+"rarity": "r",
+"colors": "",
+"cmc": 0.0,
+"type": "Land \u2014 Island Swamp"
+},
+{
+"name": "Wesley Crusher, Starfleet Cadet",
+"img": "https://cards.scryfall.io/normal/front/9/5/956eeb71-fd5f-4a26-aff6-77127c0ad4e7.jpg?1793274247",
+"rarity": "r",
+"colors": "U",
+"cmc": 4.0,
+"type": "Legendary Creature \u2014 Human Officer"
+},
+{
+"name": "Will Riker, First in the Field",
+"img": "https://cards.scryfall.io/normal/front/9/4/9422d025-9460-44b6-8071-d896f20b87ea.jpg?1793013606",
+"rarity": "r",
+"colors": "R",
+"cmc": 4.0,
+"type": "Legendary Creature \u2014 Human Officer"
+},
+{
+"name": "Worf, Intelligence Contractor",
+"img": "https://cards.scryfall.io/normal/front/7/d/7df6c8c1-1f85-4c5d-a4f6-9ffcdad1b12e.jpg?1792508250",
+"rarity": "r",
+"colors": "R",
+"cmc": 3.0,
+"type": "Legendary Creature \u2014 Klingon Warrior Spy"
+},
+{
+"name": "Year of Hell",
+"img": "https://cards.scryfall.io/normal/front/4/a/4ab931e9-fb07-4da2-a0d9-acfec2ac9e19.jpg?1792753960",
+"rarity": "r",
+"colors": "RU",
+"cmc": 3.0,
+"type": "Enchantment \u2014 Saga"
+}
+],
+"e:trk r:m cn<=306 -t:basic": [
+{
+"name": "Borg Cube",
+"img": "https://cards.scryfall.io/normal/front/e/5/e58f7310-3fd5-48d5-b6b7-a5d3e1808bbc.jpg?1792508285",
+"rarity": "m",
+"colors": "BW",
+"cmc": 7.0,
+"type": "Artifact \u2014 Spacecraft"
+},
+{
+"name": "Captain James T. Kirk",
+"img": "https://cards.scryfall.io/normal/front/4/0/40a0466d-20bb-4ed5-858d-947fb9144580.jpg?1784036779",
+"rarity": "m",
+"colors": "R",
+"cmc": 3.0,
+"type": "Legendary Creature \u2014 Human Officer"
+},
+{
+"name": "Captain Jean-Luc Picard",
+"img": "https://cards.scryfall.io/normal/front/b/7/b7114271-eb05-41e2-ad96-a34f53492312.jpg?1792508148",
+"rarity": "m",
+"colors": "W",
+"cmc": 3.0,
+"type": "Legendary Creature \u2014 Human Officer"
+},
+{
+"name": "Captain Kathryn Janeway",
+"img": "https://cards.scryfall.io/normal/front/d/1/d17ea45c-7f9c-411f-b7d3-ca7100ffe53b.jpg?1784036788",
+"rarity": "m",
+"colors": "G",
+"cmc": 4.0,
+"type": "Legendary Creature \u2014 Human Officer"
+},
+{
+"name": "Crystalline Entity",
+"img": "https://cards.scryfall.io/normal/front/c/b/cbc4ac70-0a4c-4973-a366-dd67d8901e21.jpg?1784036804",
+"rarity": "m",
+"colors": "",
+"cmc": 8.0,
+"type": "Artifact Creature \u2014 Elemental"
+},
+{
+"name": "Death Is Irrelevant",
+"img": "https://cards.scryfall.io/normal/front/4/0/408cb5dd-1a79-47a9-98ea-41f3f4502c5e.jpg?1792668404",
+"rarity": "m",
+"colors": "B",
+"cmc": 8.0,
+"type": "Enchantment"
+},
+{
+"name": "Deep Space 9",
+"img": "https://cards.scryfall.io/normal/front/7/6/76b039c5-e0a1-410a-954b-52f304e31f7f.jpg?1792508419",
+"rarity": "m",
+"colors": "",
+"cmc": 9.0,
+"type": "Legendary Artifact \u2014 Spacecraft"
+},
+{
+"name": "Dr. Beverly Crusher",
+"img": "https://cards.scryfall.io/normal/front/e/f/ef9c5790-d909-4271-90bd-5fa4816ddd6b.jpg?1784065540",
+"rarity": "m",
+"colors": "W",
+"cmc": 3.0,
+"type": "Legendary Creature \u2014 Human Doctor"
+},
+{
+"name": "Dr. Joseph M'Benga",
+"img": "https://cards.scryfall.io/normal/front/c/2/c27e6865-40ba-406c-9dce-d8a7a9b8035b.jpg?1792508272",
+"rarity": "m",
+"colors": "G",
+"cmc": 4.0,
+"type": "Legendary Creature \u2014 Human Doctor"
+},
+{
+"name": "Excalbian Gamemaster",
+"img": "https://cards.scryfall.io/normal/front/3/1/31b5780c-8c5f-4836-8848-1eea1d416a93.jpg?1792753846",
+"rarity": "m",
+"colors": "W",
+"cmc": 6.0,
+"type": "Creature \u2014 Excalbian"
+},
+{
+"name": "Georgiou, Terran Emperor",
+"img": "https://cards.scryfall.io/normal/front/a/6/a68361a3-83fa-44b5-92b5-b7905866fc99.jpg?1792753873",
+"rarity": "m",
+"colors": "B",
+"cmc": 6.0,
+"type": "Legendary Creature \u2014 Human Rogue Noble"
+},
+{
+"name": "Gul Dukat, Colonial Prefect",
+"img": "https://cards.scryfall.io/normal/front/7/a/7adc6373-1196-448f-8aee-cee7a890c724.jpg?1793359426",
+"rarity": "m",
+"colors": "B",
+"cmc": 7.0,
+"type": "Legendary Creature \u2014 Cardassian Rogue"
+},
+{
+"name": "Infinite Diversity",
+"img": "https://cards.scryfall.io/normal/front/3/3/33ade614-3593-4055-8ecc-2d9e4858ba19.jpg?1793273819",
+"rarity": "m",
+"colors": "R",
+"cmc": 9.0,
+"type": "Sorcery"
+},
+{
+"name": "Jadzia Dax, Living Legacy",
+"img": "https://cards.scryfall.io/normal/front/b/d/bd342f8b-9072-487d-8a33-b1bb149f1502.jpg?1793013267",
+"rarity": "m",
+"colors": "G",
+"cmc": 2.0,
+"type": "Legendary Creature \u2014 Trill Scientist"
+},
+{
+"name": "Khan, Vengeful Heart",
+"img": "https://cards.scryfall.io/normal/front/a/6/a6f47b34-02fb-41d2-978a-a6d0a47ee8ba.jpg?1792551016",
+"rarity": "m",
+"colors": "B",
+"cmc": 4.0,
+"type": "Legendary Creature \u2014 Human Warrior"
+},
+{
+"name": "Kobayashi Maru Scenario",
+"img": "https://cards.scryfall.io/normal/front/c/7/c7fb72cc-1bc6-4774-9798-44824de46c72.jpg?1792508172",
+"rarity": "m",
+"colors": "U",
+"cmc": 3.0,
+"type": "Enchantment"
+},
+{
+"name": "Lieutenant Commander Data",
+"img": "https://cards.scryfall.io/normal/front/c/6/c6d5da51-6c74-4dd5-a532-cf4c2a7b601c.jpg?1792508182",
+"rarity": "m",
+"colors": "U",
+"cmc": 3.0,
+"type": "Legendary Artifact Creature \u2014 Android Scientist"
+},
+{
+"name": "Mr. Spock, Science Officer",
+"img": "https://cards.scryfall.io/normal/front/d/1/d19fc127-669e-4264-935a-e5991e6c0964.jpg?1792508192",
+"rarity": "m",
+"colors": "U",
+"cmc": 4.0,
+"type": "Legendary Creature \u2014 Vulcan Human Scientist"
+},
+{
+"name": "Q, Stacking the Deck",
+"img": "https://cards.scryfall.io/normal/front/d/c/dcbe34db-0065-4960-92b8-3ea1d336e803.jpg?1792508237",
+"rarity": "m",
+"colors": "R",
+"cmc": 4.0,
+"type": "Legendary Creature \u2014 Q"
+},
+{
+"name": "Quark, Humble Proprietor",
+"img": "https://cards.scryfall.io/normal/front/9/6/96104754-57e2-46e9-948d-628aab2aa0ad.jpg?1792508242",
+"rarity": "m",
+"colors": "R",
+"cmc": 3.0,
+"type": "Legendary Creature \u2014 Ferengi Rogue"
+},
+{
+"name": "Rok-Tahk, Budding Scientist",
+"img": "https://cards.scryfall.io/normal/front/7/8/787bd19b-586e-4451-850b-60e0857bada0.jpg?1793273846",
+"rarity": "m",
+"colors": "G",
+"cmc": 6.0,
+"type": "Legendary Creature \u2014 Brikar Scientist"
+},
+{
+"name": "Scotty, Miracle Worker",
+"img": "https://cards.scryfall.io/normal/front/4/2/42f77f9e-5e56-45ac-aa93-36353c92bca9.jpg?1793013054",
+"rarity": "m",
+"colors": "U",
+"cmc": 3.0,
+"type": "Legendary Creature \u2014 Human Artificer"
+},
+{
+"name": "Seven of Nine, Unassimilated",
+"img": "https://cards.scryfall.io/normal/front/d/d/ddc517bd-27e1-4688-8941-a41c312bd782.jpg?1792508210",
+"rarity": "m",
+"colors": "U",
+"cmc": 2.0,
+"type": "Legendary Artifact Creature \u2014 Human Officer"
+},
+{
+"name": "Starfleet Academy",
+"img": "https://cards.scryfall.io/normal/front/2/d/2da8d3bf-4397-4844-90d6-dd888becc804.jpg?1792508542",
+"rarity": "m",
+"colors": "",
+"cmc": 0.0,
+"type": "Legendary Land"
+},
+{
+"name": "U.S.S. Enterprise-A, Free Spirit",
+"img": "https://cards.scryfall.io/normal/front/9/9/99429015-6e5d-4ecf-aaf7-eba181bcffc7.jpg?1792508162",
+"rarity": "m",
+"colors": "W",
+"cmc": 5.0,
+"type": "Legendary Artifact \u2014 Spacecraft"
+}
+],
+"e:trk (cn:275 or cn:277 or cn:280 or cn:281 or cn:283 or cn:288 or cn:291 or cn:293 or cn:294 or cn:305)": [
+{
+"name": "Andoria",
+"img": "https://cards.scryfall.io/normal/front/0/e/0e9e72ef-3e34-4d19-aec0-b5e1ba84d244.jpg?1792632926",
+"rarity": "c",
+"colors": "",
+"cmc": 0.0,
+"type": "Land \u2014 Planet"
+},
+{
+"name": "Bajor",
+"img": "https://cards.scryfall.io/normal/front/f/f/ff5254a6-4961-4604-b65b-2eb0ce9b1c82.jpg?1792632930",
+"rarity": "c",
+"colors": "",
+"cmc": 0.0,
+"type": "Land \u2014 Planet"
+},
+{
+"name": "Cardassia Prime",
+"img": "https://cards.scryfall.io/normal/front/d/6/d634424f-9148-46a5-95e3-4965a9226bb4.jpg?1792632933",
+"rarity": "c",
+"colors": "",
+"cmc": 0.0,
+"type": "Land \u2014 Planet"
+},
+{
+"name": "Earth, Sector 001",
+"img": "https://cards.scryfall.io/normal/front/5/2/5278d354-97c4-4c21-a902-2f9252b151eb.jpg?1792632943",
+"rarity": "c",
+"colors": "",
+"cmc": 0.0,
+"type": "Land \u2014 Planet"
+},
+{
+"name": "Ferenginar",
+"img": "https://cards.scryfall.io/normal/front/1/7/17fab75f-7ff9-4c50-a6f7-03a85cd275bf.jpg?1792632949",
+"rarity": "c",
+"colors": "",
+"cmc": 0.0,
+"type": "Land \u2014 Planet"
+},
+{
+"name": "Orion",
+"img": "https://cards.scryfall.io/normal/front/d/e/dec37ff4-d6e9-4b87-865b-125b17162465.jpg?1792632952",
+"rarity": "c",
+"colors": "",
+"cmc": 0.0,
+"type": "Land \u2014 Planet"
+},
+{
+"name": "Qo'noS",
+"img": "https://cards.scryfall.io/normal/front/f/1/f1558d93-8a8a-45e0-bcdc-e6cd42f716dc.jpg?1792632963",
+"rarity": "c",
+"colors": "",
+"cmc": 0.0,
+"type": "Land \u2014 Planet"
+},
+{
+"name": "Risa",
+"img": "https://cards.scryfall.io/normal/front/c/8/c89e7680-9868-4fea-9aaf-6af03bfa0692.jpg?1792632968",
+"rarity": "c",
+"colors": "",
+"cmc": 0.0,
+"type": "Land \u2014 Planet"
+},
+{
+"name": "Romulus",
+"img": "https://cards.scryfall.io/normal/front/1/b/1bce111b-b07c-4589-9b6d-f0b5f320808c.jpg?1792632971",
+"rarity": "c",
+"colors": "",
+"cmc": 0.0,
+"type": "Land \u2014 Planet"
+},
+{
+"name": "Vulcan",
+"img": "https://cards.scryfall.io/normal/front/f/c/fc3fe0da-8d93-4f1c-9aad-c2fdc9fe34fc.jpg?1792632981",
+"rarity": "c",
+"colors": "",
+"cmc": 0.0,
+"type": "Land \u2014 Planet"
+}
+],
+"e:trk t:basic": [
+{
+"name": "Forest",
+"img": "https://cards.scryfall.io/normal/front/d/c/dce15387-4114-4b3e-91aa-5b42b45c44ac.jpg?1785981675",
+"rarity": "c",
+"colors": "",
+"cmc": 0.0,
+"type": "Basic Land \u2014 Forest"
+},
+{
+"name": "Island",
+"img": "https://cards.scryfall.io/normal/front/f/3/f3cc07cd-cc79-4745-b0b7-eade60175cc3.jpg?1785981645",
+"rarity": "c",
+"colors": "",
+"cmc": 0.0,
+"type": "Basic Land \u2014 Island"
+},
+{
+"name": "Mountain",
+"img": "https://cards.scryfall.io/normal/front/2/a/2a844b96-6616-4c39-8f4f-5d14a3b2bd55.jpg?1785981666",
+"rarity": "c",
+"colors": "",
+"cmc": 0.0,
+"type": "Basic Land \u2014 Mountain"
+},
+{
+"name": "Plains",
+"img": "https://cards.scryfall.io/normal/front/8/a/8ab0f4c0-b331-4c57-b68f-2e24bb5ba06c.jpg?1785981632",
+"rarity": "c",
+"colors": "",
+"cmc": 0.0,
+"type": "Basic Land \u2014 Plains"
+},
+{
+"name": "Swamp",
+"img": "https://cards.scryfall.io/normal/front/b/7/b7387103-1df1-4fd0-9e91-1544509792c7.jpg?1785981659",
+"rarity": "c",
+"colors": "",
+"cmc": 0.0,
+"type": "Basic Land \u2014 Swamp"
+}
+],
+"e:sds": [
+{
+"name": "Arcum Dagsson",
+"img": "https://cards.scryfall.io/normal/front/1/5/158bbb41-a954-4bd2-8414-8bf1c275f7cf.jpg?1793187334",
+"rarity": "m",
+"colors": "U",
+"cmc": 4.0,
+"type": "Legendary Creature \u2014 Human Artificer"
+},
+{
+"name": "Bristly Bill, Spine Sower",
+"img": "https://cards.scryfall.io/normal/front/9/8/9845bd74-326f-4506-87f9-ead7d2fa6cfa.jpg?1792507751",
+"rarity": "m",
+"colors": "G",
+"cmc": 2.0,
+"type": "Legendary Creature \u2014 Plant Druid"
+},
+{
+"name": "Bruvac the Grandiloquent",
+"img": "https://cards.scryfall.io/normal/front/4/2/426bd73c-67d2-4f9a-8fd9-214ccacb1d7d.jpg?1793187341",
+"rarity": "m",
+"colors": "U",
+"cmc": 3.0,
+"type": "Legendary Creature \u2014 Human Advisor"
+},
+{
+"name": "Captain Sisay",
+"img": "https://cards.scryfall.io/normal/front/e/d/ed9010d9-3ebc-4374-b7d0-56660fbc49a2.jpg?1793187464",
+"rarity": "m",
+"colors": "GW",
+"cmc": 4.0,
+"type": "Legendary Creature \u2014 Human Soldier"
+},
+{
+"name": "Decree of Pain",
+"img": "https://cards.scryfall.io/normal/front/5/d/5d041b08-0021-438a-80fd-ca54839ffe5e.jpg?1793187345",
+"rarity": "m",
+"colors": "B",
+"cmc": 8.0,
+"type": "Sorcery"
+},
+{
+"name": "Drivnod, Carnage Dominus",
+"img": "https://cards.scryfall.io/normal/front/4/0/40a91407-3463-4a72-9a5d-497a877e7125.jpg?1793187385",
+"rarity": "m",
+"colors": "B",
+"cmc": 5.0,
+"type": "Legendary Creature \u2014 Phyrexian Horror"
+},
+{
+"name": "Empress Galina",
+"img": "https://cards.scryfall.io/normal/front/9/7/9782a592-6c58-4c9b-af34-d1af28c97dac.jpg?1793187323",
+"rarity": "m",
+"colors": "U",
+"cmc": 5.0,
+"type": "Legendary Creature \u2014 Merfolk Noble"
+},
+{
+"name": "Ertai Resurrected",
+"img": "https://cards.scryfall.io/normal/front/5/2/528f2bfb-c09f-4bb9-a92f-6fcf23525046.jpg?1793187451",
+"rarity": "m",
+"colors": "BU",
+"cmc": 4.0,
+"type": "Legendary Creature \u2014 Phyrexian Human Wizard"
+},
+{
+"name": "Flare of Fortitude",
+"img": "https://cards.scryfall.io/normal/front/3/6/362e20d5-5e7f-4367-86d0-ac5fc556682d.jpg?1793187303",
+"rarity": "m",
+"colors": "W",
+"cmc": 4.0,
+"type": "Instant"
+},
+{
+"name": "Hull Breach",
+"img": "https://cards.scryfall.io/normal/front/2/a/2a22afed-3256-4f19-8f0a-d28461ea7263.jpg?1793187436",
+"rarity": "m",
+"colors": "GR",
+"cmc": 2.0,
+"type": "Sorcery"
+},
+{
+"name": "Isshin, Two Heavens as One",
+"img": "https://cards.scryfall.io/normal/front/8/a/8a4eed16-2ac2-4d99-b2bf-7182e184c3cb.jpg?1793187447",
+"rarity": "m",
+"colors": "BRW",
+"cmc": 3.0,
+"type": "Legendary Creature \u2014 Human Samurai"
+},
+{
+"name": "Jhoira, Weatherlight Captain",
+"img": "https://cards.scryfall.io/normal/front/c/4/c452702c-4780-4f1f-aa96-38342943043c.jpg?1793187460",
+"rarity": "m",
+"colors": "RU",
+"cmc": 4.0,
+"type": "Legendary Creature \u2014 Human Artificer"
+},
+{
+"name": "Kenrith, the Returned King",
+"img": "https://cards.scryfall.io/normal/front/c/a/cac2da3a-b0a3-49c6-a988-4cd964e49bb5.jpg?1792507657",
+"rarity": "m",
+"colors": "W",
+"cmc": 5.0,
+"type": "Legendary Creature \u2014 Human Noble"
+},
+{
+"name": "Loot, Exuberant Explorer",
+"img": "https://cards.scryfall.io/normal/front/2/c/2c0b7e4c-5895-4fcf-809d-9be5fb69ecff.jpg?1793187403",
+"rarity": "m",
+"colors": "G",
+"cmc": 3.0,
+"type": "Legendary Creature \u2014 Beast Noble"
+},
+{
+"name": "Mikaeus, the Lunarch",
+"img": "https://cards.scryfall.io/normal/front/f/5/f57d8134-4ec9-40f2-8d7b-560f246215a5.jpg?1793187352",
+"rarity": "m",
+"colors": "W",
+"cmc": 1.0,
+"type": "Legendary Creature \u2014 Human Cleric"
+},
+{
+"name": "Minamo, School at Water's Edge",
+"img": "https://cards.scryfall.io/normal/front/d/2/d291660e-cbbc-4b69-bbc8-2c905f70dd0b.jpg?1792507766",
+"rarity": "m",
+"colors": "",
+"cmc": 0.0,
+"type": "Legendary Land"
+},
+{
+"name": "Mogis, God of Slaughter",
+"img": "https://cards.scryfall.io/normal/front/6/4/642ac210-8933-40bc-b8e0-c7461fdbe05b.jpg?1793187483",
+"rarity": "m",
+"colors": "BR",
+"cmc": 4.0,
+"type": "Legendary Enchantment Creature \u2014 God"
+},
+{
+"name": "Phyrexian Tower",
+"img": "https://cards.scryfall.io/normal/front/c/1/c1649447-4442-44ce-90f6-a328c123623b.jpg?1793187501",
+"rarity": "m",
+"colors": "",
+"cmc": 0.0,
+"type": "Legendary Land"
+},
+{
+"name": "Prosper, Tome-Bound",
+"img": "https://cards.scryfall.io/normal/front/e/5/e5fb20b1-2270-463a-b307-e337ceb1fd47.jpg?1792507763",
+"rarity": "m",
+"colors": "BR",
+"cmc": 4.0,
+"type": "Legendary Creature \u2014 Tiefling Warlock"
+},
+{
+"name": "Riku of Many Paths",
+"img": "https://cards.scryfall.io/normal/front/8/f/8ffdcede-29bf-45c2-9f5a-dee72748c424.jpg?1793187471",
+"rarity": "m",
+"colors": "GRU",
+"cmc": 3.0,
+"type": "Legendary Creature \u2014 Human Wizard"
+},
+{
+"name": "Rishkar, Peema Renegade",
+"img": "https://cards.scryfall.io/normal/front/1/a/1a4903bb-3df8-4852-a655-62d0757421c7.jpg?1793187411",
+"rarity": "m",
+"colors": "G",
+"cmc": 3.0,
+"type": "Legendary Creature \u2014 Elf Druid"
+},
+{
+"name": "Sen Triplets",
+"img": "https://cards.scryfall.io/normal/front/d/2/d25109e0-f9dd-4cc4-b58f-9e05fb979052.jpg?1793187420",
+"rarity": "m",
+"colors": "BUW",
+"cmc": 5.0,
+"type": "Legendary Artifact Creature \u2014 Human Wizard"
+},
+{
+"name": "Sheoldred, the Apocalypse",
+"img": "https://cards.scryfall.io/normal/front/c/6/c68629ff-72b3-40a2-b578-cddb6ddb4ccf.jpg?1793238904",
+"rarity": "m",
+"colors": "B",
+"cmc": 4.0,
+"type": "Legendary Creature \u2014 Phyrexian Praetor"
+},
+{
+"name": "Shizo, Death's Storehouse",
+"img": "https://cards.scryfall.io/normal/front/d/f/df6930d1-2ce3-4257-a212-0e562a1b152c.jpg?1793187508",
+"rarity": "m",
+"colors": "",
+"cmc": 0.0,
+"type": "Legendary Land"
+},
+{
+"name": "Sisay, Weatherlight Captain",
+"img": "https://cards.scryfall.io/normal/front/7/0/7002530b-41cf-4b2e-9ccd-4fd305364c6b.jpg?1793187362",
+"rarity": "m",
+"colors": "W",
+"cmc": 3.0,
+"type": "Legendary Creature \u2014 Human Soldier"
+},
+{
+"name": "Stella Lee, Wild Card",
+"img": "https://cards.scryfall.io/normal/front/5/4/54820d80-f32e-4e2f-a0e2-4db781444217.jpg?1793187478",
+"rarity": "m",
+"colors": "RU",
+"cmc": 3.0,
+"type": "Legendary Creature \u2014 Human Rogue"
+},
+{
+"name": "Talon Gates of Madara",
+"img": "https://cards.scryfall.io/normal/front/3/e/3e2c6447-e599-4b89-8a34-e46aa306a3f7.jpg?1793187495",
+"rarity": "m",
+"colors": "",
+"cmc": 0.0,
+"type": "Land \u2014 Gate"
+},
+{
+"name": "Tatyova, Benthic Druid",
+"img": "https://cards.scryfall.io/normal/front/7/0/70a62c18-ccce-4c6a-8a72-9300c03b2c83.jpg?1793187425",
+"rarity": "m",
+"colors": "GU",
+"cmc": 5.0,
+"type": "Legendary Creature \u2014 Merfolk Druid"
+},
+{
+"name": "Thada Adel, Acquisitor",
+"img": "https://cards.scryfall.io/normal/front/1/d/1ddcb7a0-d5ab-44e3-8579-657c2b6c0222.jpg?1793187318",
+"rarity": "m",
+"colors": "U",
+"cmc": 3.0,
+"type": "Legendary Creature \u2014 Merfolk Rogue"
+},
+{
+"name": "Torbran, Thane of Red Fell",
+"img": "https://cards.scryfall.io/normal/front/c/b/cb853023-8e88-4af6-9257-ef465c7844c6.jpg?1793187394",
+"rarity": "m",
+"colors": "R",
+"cmc": 4.0,
+"type": "Legendary Creature \u2014 Dwarf Noble"
+}
 ]
 }

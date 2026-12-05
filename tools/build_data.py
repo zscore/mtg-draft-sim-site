@@ -29,6 +29,8 @@ DATA = Path(os.environ.get("MTG_DATA_DIR") or SITE.parent / "mtg-data" / "data")
 SHARDS = DATA / "features" / "picks_all"
 CACHE = SITE / "tools" / "scryfall_cache.json"
 SHEET_CACHE = SITE / "tools" / "scryfall_sheets.json"
+# 17Lands spellings Scryfall doesn't know (as in ../mtg-data's mtgdata.cardinfo.NAME_FIXES)
+SCRYFALL_NAME = {"All Good Things . . .": "All Good Things..."}
 HEADERS = {"User-Agent": "mtg-draft-sim-site/0.1", "Accept": "application/json",
            "Content-Type": "application/json"}
 
@@ -64,14 +66,15 @@ def lookup(keys, cache):
         missed = []
         for i in range(0, len(todo), 75):
             chunk = todo[i:i + 75]
-            ids = [({"name": n, "set": s.lower()} if attempt == "set" else
-                    {"name": n if attempt == "name" else n.split(" // ")[0]}) for n, s in chunk]
+            sn = {n: SCRYFALL_NAME.get(n, n) for n, _ in chunk}
+            ids = [({"name": sn[n], "set": s.lower()} if attempt == "set" else
+                    {"name": sn[n] if attempt == "name" else sn[n].split(" // ")[0]}) for n, s in chunk]
             res = scryfall("https://api.scryfall.com/cards/collection", {"identifiers": ids})
             found = {}
             for c in res["data"]:
                 found[c["name"].lower()] = found[c["name"].split(" // ")[0].lower()] = c
             for n, s in chunk:
-                c = found.get(n.lower()) or found.get(n.split(" // ")[0].lower())
+                c = found.get(sn[n].lower()) or found.get(sn[n].split(" // ")[0].lower())
                 if c:
                     cache["|".join((n, s))] = summarize(c)
                 else:
@@ -111,6 +114,7 @@ def resolve_collation(code, cards, cache):
     by_name = {}
     norm = lambda n: re.sub(r"[^\x00-\x7f]", "?", n.lower())  # 17Lands writes "Bespoke Bō" as "Bespoke B?"
     for i, c in cards.items():
+        by_name.setdefault(norm(SCRYFALL_NAME.get(c["name"], c["name"])), i)
         by_name.setdefault(norm(c["name"]), i)
         by_name.setdefault(norm(c["name"].split(" // ")[0]), i)
     sheets, images = {}, {}
